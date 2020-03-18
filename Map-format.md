@@ -1,4 +1,4 @@
-In this wiki, I'll be writing down everything I know about the map format of ETS2 and ATS.
+In this wiki, I'll be creating some documentation about the map format of ETS2 and ATS.
 
 I'll be using the output of the editor console command `edit_save_text` as a guideline. 
 
