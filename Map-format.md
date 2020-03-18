@@ -11,6 +11,6 @@ Each sector has a size of 4000x40000 units (= meters) and consists of four files
 
 * the [.base and .aux](https://github.com/sk-zk/test/wiki/base-and-aux) files, which contain the items and nodes of the sector.
  The structure of the two files is identical; the only difference is which item types they contain.
-* the .data file, which contains the terrain and vegetation settings for Road and Prefab
+* the [[.data|data]] file, which contains the terrain and vegetation settings for Road and Prefab
  items specifically.
 * The [[.desc|desc]] file, which contains data about the sector itself.
