@@ -1,6 +1,6 @@
 The .mbd file is the root of a [[map|Map Format]] and contains the following:
 
-### [[Header]]
+### Header
 See [[Header]].
 
 ### `u64 editor_map_id`
