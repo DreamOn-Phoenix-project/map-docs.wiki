@@ -110,6 +110,6 @@ Road height offsets, multiplied by 100. If the road is not split into two lanes,
 The UIDs of the backward and forward nodes of the road.
 
 ### `float length`
-Length of the road segment.
+Length of the road segment. See [[Polyline item]].
 
 ## Data part
