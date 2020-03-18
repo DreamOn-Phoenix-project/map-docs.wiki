@@ -14,3 +14,8 @@ Each sector has a size of 4000x40000 units (= meters) and consists of four files
 * the [[.data|data]] file, which contains the cosmetic stuff for Road and Prefab
  items specifically.
 * The [[.desc|desc]] file, which contains data about the sector itself.
+
+## Data types
+The string type in this format is a pascal string where the length prefix is a uint64.
+
+A [[token]] is an 8-byte string of up to 12 characters used throughout the Prism engine.
