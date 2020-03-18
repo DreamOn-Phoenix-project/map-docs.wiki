@@ -8,7 +8,7 @@ See [[Header]].
 Contains the items of the sector.
 
 .base contains the following item types: 
-Bus Stop, City, Company, Cut Plane, Ferry, Garage, Map Area, Prefab, Road, Service, 
+Bus Stop, City, Company, Cut Plane, Ferry, Garage, Map Area, Map Overlay, Prefab, Road, Service, 
 Sign (if it has a traffic rule), Traffic Area, Trajectory, Trigger.
 
 .aux contains the following item types:
