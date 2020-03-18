@@ -61,3 +61,31 @@ Terrain profile and coefficient for the terrain assigned to this node.
 Semaphore profile for this prefab.
 
 ## Data part
+### `token prefab_look`
+The model look.
+
+### `array_struct node_infos`
+One per node. See [[Prefab node struct]].
+
+### `u32 vegetation_part_count`
+### `array_struct vegetation_parts`
+List of vegetation parts.
+
+### `u32 rnd_seed`
+The seed used for placing vegetation.
+
+### `u32 veg_sphere_count`
+### `array_struct veg_spheres`
+See [[Vegetation sphere struct]].
+
+### `array_struct corners`
+Corner models:
+
+#### `token corner_model`
+#### `token corner_variant`
+#### `token corner_look`
+
+Repeated 4 times, regardless of how many nodes or corners the prefab has.
+
+### `array_struct quads`
+Terrain data. See [[Quad info struct]].
