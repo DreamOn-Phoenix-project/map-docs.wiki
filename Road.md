@@ -184,4 +184,4 @@ List of enabled additional parts.
 
 ### `float right_uv_rot`
 ### `float left_uv_rot`
-UV rotation of the terrain textures.
+UV rotation of terrain textures.
