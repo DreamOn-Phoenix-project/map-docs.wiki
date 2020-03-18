@@ -17,13 +17,17 @@ The amount of terrain quad columns.
 The grid size of a terrain is determined by the item's length and settings and
 can't be set freely. The game will complain about it if you do. They are calculated as follows:
 
-#### Roads
+#### Rows
 
-TODO: Add this
+The game has a hardcoded sequence for the size of a row:
 
-#### Standalone terrains
+1, 1, 1, 2, 6, 6, 10, 10, 10, 20, 40, 50, 50, 50, 100.
 
-TODO: Add this
+With a terrain size of 10, for example, you get 5 rows: 1 + 1 + 1 + 2 + 6.
+
+#### Columns
+
+TODO: Complete this section
 
 ### `u32 storage_size`
 Total amount of terrain quads (the above two values multiplied).
