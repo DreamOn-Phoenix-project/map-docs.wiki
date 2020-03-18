@@ -14,11 +14,22 @@ The amount of terrain quad rows.
 ### `u16 size_y: 7`
 The amount of terrain quad columns.
 
+The grid size of a terrain is determined by the item's length and settings and
+can't be set freely. The game will complain about it if you do. They are calculated as follows:
+
+#### Roads
+
+TODO: Add this
+
+#### Standalone terrains
+
+TODO: Add this
+
 ### `u32 storage_size`
 Total amount of terrain quads (the above two values multiplied).
 
 ### `u32 data` (repeated)
-Now we get into the actual quad data; one per quad. 
+Now we get into the actual quad data; one uint per quad. 
 
 Data is stored as [nibbles](https://en.wikipedia.org/wiki/Nibble).
 
