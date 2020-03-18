@@ -9,7 +9,7 @@ The root of a map is the [[.mbd|mbd]] file `(mapname).mbd`. It contains some glo
 The content of a map is divided into individual sectors stored in a subfolder with the same name as the map.
 Each sector has a size of 4000x40000 units (= meters) and consists of four files:
 
-* the [.base and .aux](https://github.com/sk-zk/test/wiki/base-and-aux) files, which contain the items and nodes of the sector.
+* the [.base and .aux](https://github.com/sk-zk/map-docs/wiki/base-and-aux) files, which contain the items and nodes of the sector.
  The structure of the two files is identical; the only difference is which item types they contain.
 * the [[.data|data]] file, which contains the cosmetic stuff for Road and Prefab
  items specifically.
