@@ -1,4 +1,4 @@
-The .mbd file is the root of a map and contains the following:
+The .mbd file is the root of a [[map|Map Format]] and contains the following:
 
 ### [[Header]]
 See [[Header]].
