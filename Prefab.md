@@ -4,20 +4,20 @@
 See [[kDOP item]]. 
 
 Flags I know about are:
-Bit 0: Is tunnel  
-Bit 1: Custom semaphores
-Bit 2: No collision
-Bit 16: No boundary
-Bit 17: Hide in UI map
-Bit 18: Is state border
-Bit 21: No activation
-Bit 22: Left hand traffic
-Bit 24: Water reflection
-Bit 25: Is ferry entrance
-Bit 26: Ignore cut planes
-Bit 27: No AI vehicles
-Bit 29: Low poly vegetation
-Bit 30: No terrain shadows
+Bit 0: Is tunnel    
+Bit 1: Custom semaphores    
+Bit 2: No collision    
+Bit 16: No boundary    
+Bit 17: Hide in UI map    
+Bit 18: Is state border  
+Bit 21: No activation  
+Bit 22: Left hand traffic  
+Bit 24: Water reflection  
+Bit 25: Is ferry entrance  
+Bit 26: Ignore cut planes  
+Bit 27: No AI vehicles  
+Bit 29: Low poly vegetation  
+Bit 30: No terrain shadows  
 
 ### `token prefab_model`
 The unit name of the prefab.
@@ -60,3 +60,4 @@ Terrain profile and coefficient for the terrain assigned to this node.
 ### `token semaphore_profile`
 Semaphore profile for this prefab.
 
+## Data part
