@@ -129,7 +129,7 @@ Appears twice because there are two models per side.
 Terrain size multiplied by 10. Maximum size is 6500.
 
 ### `array_struct right_vegetation`
-Vegetation settings, see [[Vegetation struct]].
+Vegetation settings, see [[Vegetation struct]]. Contains three items.
 
 ### `token right_sidewalk`
 Sidewalk for legacy roads.
