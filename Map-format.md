@@ -1,5 +1,7 @@
 In this section, I'll be writing down everything I know about the map format of ETS2 and ATS.
 
+I'll be using the output of edit_save_text as a guideline.
+
 ## mbd
 The root of a map is the .mbd file `(mapname).mbd`. It contains some global settings, such as the scale of the map.
 
