@@ -19,7 +19,7 @@ can't be set freely. The game will complain about it if you do. They are calcula
 
 #### Rows
 
-The game has a hardcoded sequence for the size of a row:
+The game has a hardcoded sequence for row sizes:
 
 1, 1, 1, 2, 6, 6, 10, 10, 10, 20, 40, 50, 50, 50, 100.
 
