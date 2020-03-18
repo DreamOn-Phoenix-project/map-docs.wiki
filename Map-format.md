@@ -1,5 +1,9 @@
+In this section, I'll be writing down everything I know about the map format of ETS2 and ATS.
+
+## mbd
 The root of a map is the .mbd file `(mapname).mbd`. It contains some global settings, such as the scale of the map.
 
+## Sectors
 The content of a map is divided into individual sectors stored in a subfolder with the same name as the map.
 Each sector has a size of 4000x40000 units (= meters) and consists of four files:
 
