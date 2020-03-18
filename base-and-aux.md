@@ -17,7 +17,7 @@ Contains the items of the sector.
 [[Far Model]], [[Hinge]], [[Model]], [[Mover]], [[No Weather Area]],
 [[Sign]] (if it doesn't have a traffic rule), [[Sound]], [[Terrain]], [[Walker]].
 
-Each entry starts with a [[k-DOP item]] followed by item-specific data.
+Each entry starts with a [[kDOP item]] followed by item-specific data.
 
 ### `u32 node_count`
 ### `array_struct nodes`
