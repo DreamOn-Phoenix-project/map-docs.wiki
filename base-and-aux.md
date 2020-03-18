@@ -1,6 +1,6 @@
 The .base and .aux files contain the items and nodes of a sector. The structure of the two files is identical; the only difference is which item types they contain.
 
-### [[Header]]
+### Header
 See [[Header]].
 
 ### `u32 item_count`
