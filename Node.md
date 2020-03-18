@@ -24,7 +24,7 @@ Flags I know of are:
 Bit 0: Is red node  
 Bit 1: Is country border  
 Bit 2: Free rotation  
-Byte 1: Forward country
+Byte 1: Forward country  
 Byte 2: Backward country
 
 Country IDs can be found in `/def/country`.
