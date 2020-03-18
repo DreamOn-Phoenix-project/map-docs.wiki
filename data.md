@@ -1,0 +1,10 @@
+The data file of a sector contains data for [[Road]] and [[Prefab]] items which is unimportant to game logic, such as terrain vegetation.
+
+The file contains a [[Header]] followed by the .data payloads of the items. Each entry consists of 
+
+* the UID of the item it's for, 
+* the item data.
+
+See [[Road#Data part]] and [[Prefab#Data part]] for more information.
+
+The file ends with a UID of 0xFFFFFFFFFFFFFFFFF as EOF marker.
