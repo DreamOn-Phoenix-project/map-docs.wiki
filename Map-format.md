@@ -2,8 +2,8 @@ In this section, I'll be writing down everything I know about the map format of 
 
 I'll be using the output of edit_save_text as a guideline.
 
-## mbd
-The root of a map is the .mbd file `(mapname).mbd`. It contains some global settings, such as the scale of the map.
+## [[mbd]]
+The root of a map is the [[.mbd|mbd]] file `(mapname).mbd`. It contains some global settings, such as the scale of the map.
 
 ## Sectors
 The content of a map is divided into individual sectors stored in a subfolder with the same name as the map.
