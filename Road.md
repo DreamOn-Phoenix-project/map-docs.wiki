@@ -113,3 +113,71 @@ The UIDs of the backward and forward nodes of the road.
 Length of the road segment. See [[Polyline item]].
 
 ## Data part
+### `token overlay_scheme`
+Not sure.
+
+**The following parameters are repeated for both sides:**
+
+### `token right_model`
+### `s16 right_model_offset`
+### `s16 right_model_dist`
+Model name, its offset multiplied by 100 and its distance multiplied by 100.
+
+Appears twice because there are two models per side.
+
+### `u16 right_terrain_size`
+Terrain size multiplied by 10. Maximum size is 6500.
+
+### `array_struct right_vegetation`
+Vegetation settings, see [[Vegetation struct]].
+
+### `token right_sidewalk`
+Sidewalk for legacy roads.
+
+### `struct quad_info`
+Terrain data. See [[Quad Info struct]].
+
+### `token left_model` - `struct quad_info`
+All of these are the same as above, but for the left side.
+
+### `token center_material`
+Material for the center terrain, if it exists.
+
+### `u32 center_material_color`
+Center mat color as RGBA.
+
+### `u32 rnd_seed`
+The seed used for placing vegetation.
+
+### `token center_vegetation`
+Vegetation type for the center.
+
+### `u16 center_veg_density`
+Vegetation density, multiplied by 10.
+
+### `u8 center_veg_scale`
+Scale of vegetation models.
+0 = 80% to 120%; 1 = 60% to 100%; 2 = 50% to 80%; 3 = 100% to 140%.
+
+### `u8 center_veg_offset`
+Offset from the road, multiplied by 10.
+
+### `u16 left_dvdm`
+### `u16 right_dvdm`
+### `u16 left_dvd`
+### `u16 right_dvd`
+No Detail Vegetation From and No Detail Vegetation To settings, multiplied by 10.
+
+### `u32 veg_sphere_count`
+### `array_struct veg_spheres`
+See [[Vegetation sphere struct]].
+
+### `u32 left_add_part_count`
+### `array_token left_add_parts`
+### `u32 right_add_part_count`
+### `array_token right_add_parts`
+List of enabled additional parts.
+
+### `float right_uv_rot`
+### `float left_uv_rot`
+UV rotation of the terrain textures.
