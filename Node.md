@@ -20,6 +20,7 @@ For single node items, the item is the forward item.
 
 ### `u32 flags`
 Flags I know of are:  
+
 Bit 0: Is red node  
 Bit 1: Is country border  
 Bit 2: Free rotation  
