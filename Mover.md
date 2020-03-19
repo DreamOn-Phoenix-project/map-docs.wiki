@@ -1,3 +1,7 @@
+Item file: aux.
+
+## Structure
+
 ### `struct kdop_item`
 See [[kDOP item]].
 
