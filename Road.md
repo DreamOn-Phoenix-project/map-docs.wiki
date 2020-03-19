@@ -174,7 +174,7 @@ No Detail Vegetation From and To settings, multiplied by 10.
 
 ### `u32 veg_sphere_count`
 ### `array_struct veg_spheres`
-See [[Vegetation sphere struct]].
+List of vegetation spheres. See [[Vegetation sphere struct]].
 
 ### `u32 left_add_part_count`
 ### `array_token left_add_parts`
