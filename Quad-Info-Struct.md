@@ -6,7 +6,7 @@ The list of materials applied on this terrain. The first entry is the main mater
 
 ### `u16 color_count`
 ### `u32 color` (repeated) 
-The list of colors applied to this terrain, as ARGB. By default, this list only contains white (0, FF, FF, FF).
+The list of colors applied to this terrain, as RGBA. By default, this list only contains white.
 
 ### `u16 size_x: 7`
 The amount of terrain quad rows.
