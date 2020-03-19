@@ -1,7 +1,9 @@
 **[[Map format]]**
 * [[Header]]
 * [[.mbd|mbd]]
-* [[.base/.aux|base and aux]]
+* <details>
+  <summary>[[.base/.aux|base and aux]]</summary>
+
   * [[Animated Model]]
   * [[Bezier Patch]]
   * [[Building]]
@@ -31,6 +33,8 @@
   * [[Trajectory]]
   * [[Trigger]]
   * [[Walker]]
+</details>
+
 * [[.data|data]]
 * [[.desc|desc]]
 
