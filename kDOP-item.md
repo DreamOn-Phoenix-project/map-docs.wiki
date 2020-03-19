@@ -1,7 +1,7 @@
 Each map item begins with a `kdop_item` with the following fields:
 
 ### `u32 item_type`
-The item type ID.
+The [[item type ID|Item type IDs]].
 
 * Terrain = 0x01  
 * Building = 0x02  
