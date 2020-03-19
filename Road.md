@@ -170,7 +170,7 @@ Offset from the road, multiplied by 10.
 ### `u16 right_dvdm`
 ### `u16 left_dvd`
 ### `u16 right_dvd`
-No Detail Vegetation From and No Detail Vegetation To settings, multiplied by 10.
+No Detail Vegetation From and To settings, multiplied by 10.
 
 ### `u32 veg_sphere_count`
 ### `array_struct veg_spheres`
