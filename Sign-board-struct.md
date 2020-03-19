@@ -1,7 +1,7 @@
 ### `token road`
 Symbol of the road.
 
-### `token city2`
+### `token city1`
 ### `token city2`
 City names.
 
