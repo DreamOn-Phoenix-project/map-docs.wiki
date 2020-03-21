@@ -1,4 +1,4 @@
-[[Prefab slave item|Prefab#u32-slave_count]] which is placed for the BusStation spawn point type of a prefab model.
+A [[prefab slave item|Prefab#u32-slave_count]] which is placed for the BusStation spawn point type of a prefab model.
 
 Item file: base.
 
