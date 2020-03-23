@@ -1,0 +1,23 @@
+Current DLC guard values:
+
+## In ETS2
+* 1 = East
+* 2 = Scandinavia
+* 3 = France
+* 4 = Italy
+* 5 = France and Italy
+* 6 = Baltic
+* 7 = Baltic and East
+* 8 = Baltic and Scandinavia
+* 9 = Black Sea
+* 10 = Black Sea and East
+
+## In ATS
+* 1 = Nevada
+* 2 = Arizona
+* 3 = New Mexico
+* 4 = Oregon
+* 5 = Washington
+* 6 = Oregon and Washington
+* 7 = Utah
+* 8 = New Mexico and Utah
