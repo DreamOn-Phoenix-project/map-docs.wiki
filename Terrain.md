@@ -7,6 +7,33 @@ Item file: aux.
 ### `struct kdop_item`
 See [[kDOP item]].
 
+Flags I know about:
+
+Bit 0 and 1: Right -> terrain noise  
+0 = 100%; 1 = 50%; 2 = 0%.
+
+Bit 2 and 3: Right -> terrain transition  
+0 = 16; 1 = 8; 2 = 4; 3 = 32.
+
+Bit 4 and 5: Step size  
+0 = 4m; 1 = 16m; 2 = 12m; 3 = 2m
+
+Bit 6: Right -> Vegetation collision  
+Bit 7: Water reflection  
+Bit 8: Invert railing  
+Bit 9: No collision  
+Bit 10: No boundary  
+Bit 11: Right -> No detail vegetation  
+Bit 12: Stretch terrain  
+Bit 13: Low poly vegetation  
+Bit 14: Ignore cut planes  
+Bit 16: No terrain shadows  
+Bit 18: Smooth detail vegetation  
+Bit 24 and 25: Left -> terrain noise  
+Bit 26 and 27: Left -> terrain transition  
+Bit 28: Left -> vegetation collision  
+Bit 29: Left -> no detail vegetation  
+
 ### `u64 node0_uid`
 ### `u64 node1_uid`
 UID of the backward and forward node of the item.
