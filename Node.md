@@ -1,3 +1,5 @@
+## Structure
+
 ### `u64 uid`
 The UID of the node.
 
