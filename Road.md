@@ -46,7 +46,7 @@ Bit 5: Right -> model 1 -> Shift
 Bit 6: Right -> model 1 -> Shift  
 Bit 7: No terrain shadows  
 
-Byte 1: DLC guard
+Byte 1: [[DLC guard]]
 
 Bit 17: Smooth detail vegetation  
 Bit 18: Right -> model 0 -> Flip  
