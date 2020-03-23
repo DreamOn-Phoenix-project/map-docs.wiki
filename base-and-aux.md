@@ -22,4 +22,4 @@ Each entry starts with a [[kDOP item]] followed by item-specific data.
 ### `u32 node_count`
 ### `array_struct nodes`
 
-Contains the [[nodes|Node]] of the sector.
+Contains the [[nodes|Node]] of the items in this file.
