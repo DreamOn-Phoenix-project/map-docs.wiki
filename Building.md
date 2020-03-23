@@ -13,7 +13,7 @@ Bit 2: Ignore cut planes
 Bit 3: No collision  
 Bit 4: No shadows  
 Bit 5: No mirror reflection  
-Byte 1: [[DLC guard]] 
+Byte 1: [[DLC guard]]  
 Byte 2: Color variant, 1-indexed. 0 means the scheme doesn't have any.  
 
 ### `token scheme`
