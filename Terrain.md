@@ -43,7 +43,7 @@ UID of the backward and forward node of the item.
 Don't know what this does
 
 ### `float length`
-Length of the terrain segment. See [[Polyline item]].
+Cached length of the terrain segment. See [[Polyline item]].
 
 The minimum length of a terrain is step size / 2.
 
