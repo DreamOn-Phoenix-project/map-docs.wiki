@@ -1,5 +1,4 @@
 **[[Map format]]**
-* [[Header]]
 * [[.mbd|mbd]]
 * <details>
   <summary>[[.base/.aux|base and aux]]</summary>
@@ -37,6 +36,7 @@
 
 * [[.data|data]]
 * [[.desc|desc]]
+* [[Header]]
 * [[Node]]
 
 **[[Token]]**
