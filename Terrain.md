@@ -63,11 +63,14 @@ Terrain size, multiplied by 10. Maximum size is 6500.
 
 ### `token right_profile`
 ### `float right_profile_coef`
-Terrain profile and terrain profile coefficient.
+Terrain profile and coefficient.
 
 ### `token right_prev_profile`
 ### `float right_prev_profile_coef`
-TODO
+Profile and coeffictient for the _previous_ terrain in the chain.
+
+Not sure why this is cached here, but terrains won't generate properly
+if it's just left blank.
 
 ### `array_struct vegetation`
 Three vegetation structs, see [[Vegetation struct]].
