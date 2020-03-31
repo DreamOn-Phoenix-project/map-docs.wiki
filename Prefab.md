@@ -38,6 +38,9 @@ The UIDs of the nodes of this prefab.
 It's important that the amount, position and rotation of nodes in the map 
 matches the nodes of the prefab model. 
 
+The origin node is always node 0 in this list, no matter which one it is,
+and you go around clockwise after that (I think).
+
 ### `u32 slave_count`
 ### `array_u64 slave_uids`
 Item UIDs of slave items of this prefab. These items are tied to certain spawnpoint types
@@ -50,6 +53,8 @@ Links to a [[Ferry]] item if the prefab is a ferry.
 
 ### `s16 origin_idx`
 Defines which node is the origin (=red) node.
+
+This number is an index for the ppd file, not the node list above. 
 
 ### `array_struct node_infos`
 
