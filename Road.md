@@ -6,16 +6,16 @@ See [[kDOP item]].
 
 Flags I know about are:
 
-Bits 0 and 1: Left terrain noise   
-Bits 2 and 3: Right terrain noise    
+Bits 0 and 1: Left -> terrain noise   
+Bits 2 and 3: Right -> terrain noise    
 0 = 100%; 1 = 50%; 2 = 0%.
 
-Bits 4 and 5: Left terrain transition  
-Bits 6 and 7: Right terrain transition  
+Bits 4 and 5: Left -> terrain transition  
+Bits 6 and 7: Right -> terrain transition  
 0 = 16; 1 = 8; 2 = 4; 3 = 32.
 
-Bits 8 and 9: Left sidewalk size  
-Bits 10 and 11: Right sidewalk size  
+Bits 8 and 9: Left -> sidewalk size  
+Bits 10 and 11: Right -> sidewalk size  
 This is for the legacy system. 0 = 8m; 1 = 4m; 2 = 2m; 3 = 0m.
 
 Bit 12: Right -> vegetation collision  
@@ -98,7 +98,7 @@ Road material for legacy roads. Has no effect on template roads.
 ### `s16 right_railing_offset`
 ### `token left_railing`
 ### `s16 left_railing_offset`
-Railings and their offset, multiplied by 100. This is **repeated three times**, since there are
+Railings and their offset, multiplied by 100. This is **repeated three times** because there are
 three models per side.
 
 ### `s32 right_road_height`
