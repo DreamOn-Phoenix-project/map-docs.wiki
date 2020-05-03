@@ -42,5 +42,4 @@ With this, you can set offsets for individual elements of the building.
 
 Offsets are applied to elements in order, so if you want the third element to have an offset of 5, for example, the content of the list should be [0; 0; 5]. 
 
-The editor has no UI element for this feature - all it has is a button labeled "reset offsets" which does nothing.
-
+The editor has no UI element for this feature (that I know of) except for a Reset Offsets button.
