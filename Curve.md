@@ -15,6 +15,7 @@ Bit 4: Stepped geometry
 Bit 5: Perlin noise  
 Bit 6: No shadows  
 Bit 7: No mirror reflection  
+Bit 16 to 19: Color variant, 1-indexed. 0 means the curve doesn't have any.  
 Bit 20: Low poly vegetation  
 Bit 21: Use linear path  
 Bit 22: Detail vegetation  
