@@ -32,7 +32,7 @@ Cached length of this segment, see [[Polyline item]].
 Seed. Affects schemes that use vegetation.
 
 ### `float stretch_coef`
-Stretches the scheme along the curve.
+Stretches the scheme along the path.
 
 For some buildings, this stretches the model; for others, it places the elements further apart.
 
