@@ -20,7 +20,9 @@ Bit 21: Use linear path
 Bit 22: Detail vegetation  
 
 ### `token model`
-Unit name of the curve model.
+Unit name of the curve model, as defined in `/def/world/curve_model.sii`.
+
+[Here's the official documentation](https://modding.scssoft.com/wiki/Games/ETS2/Modding_guides/1.35#Curve_items) for curve units.
 
 ### `array_u64 node_uids`
 UIDs of the backward and forward node.
