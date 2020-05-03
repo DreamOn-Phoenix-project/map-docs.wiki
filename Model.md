@@ -41,4 +41,4 @@ Relative scale of the model.
 Apparently, there are models with terrain?
 
 ### `u32 terrain_color`
-Color for said terrain; as RGBA.
+Color for said terrain as RGBA.
