@@ -1,8 +1,11 @@
 Item file: base if the sign has a traffic rule associated with it; aux otherwise.
 
 ## Structure
+<table>
 
-### `struct kdop_item`
+<tr><td>
+<strong><code>struct kdop_item</code></strong>
+</td><td>
 See [[kDOP item]].
 
 Flags I know about are:
@@ -11,29 +14,54 @@ Bit 24: Follow road direction
 Bit 26: Water reflection  
 Bit 27: Ignore cut planes
 
-### `token sign_model`
+</td></tr>
+
+<tr><td>
+<strong><code>token sign_model</code></strong>
+</td><td>
 Unit name of the sign model as defined in `/def/world/sign.sii`.
+</td></tr>
 
-### `u64 node_uid`
+<tr><td>
+<strong><code>u64 node_uid</code></strong>
+</td><td>
 UID of the node of the item.
+</td></tr>
 
-### `token sign_look`
-### `token sign_variant`
+<tr><td>
+<strong><code>token sign_look</code></strong><br>
+<strong><code>token sign_variant</code></strong>
+</td><td>
 Self-explanatory.
+</td></tr>
 
-### `u8 board count`
-### `array_struct sign_boards`
+<tr><td>
+<strong><code>u8 board count</code></strong><br>
+<strong><code>array_struct sign_boards</code></strong>
+</td><td>
 For legacy navigation signs: boards on the sign.
-AFAIK, this is either 0 or 3, even if it has 1 or 2 boards.
 
+AFAIK, this is either 0 or 3, even if it has 1 or 2 boards.  
 See [[Sign board struct]].
+</td></tr>
 
-### `string override_template`
-For template signs, this is the name of the template, as defined in `/def/sign/templates.sii`. This is not a token, but the full unit name as string, e.g. `"sign_templ.it_51"`.
+<tr><td>
+<strong><code>string override_template</code></strong>
+</td><td>
+For template signs, this is the name of the template, as defined in <code>/def/sign/templates.sii</code>. This is not a token, but the full unit name as string, e.g. <code>"sign_templ.it_51"</code>.
+</td></tr>
 
-### `struct sign_override`
-Changed attributes of the template, such as the text content or position of an element. Only exists in the file if the above `override_template` is not empty.
+<tr><td>
+<strong><code>struct sign_override</code></strong>
+</td><td>
+Changed attributes of the template, such as the text content or position of an element. Only exists in the file if the above <code>override_template</code> is not empty.
+</td></tr>
 
-#### `u32 item_count`
-#### `array_struct items`
+<tr><td>
+<strong><code>u32 item_count</code></strong><br>
+<strong><code>array_struct items</code></strong>
+</td><td>
 Override items. See [[Sign override struct]].
+</td></tr>
+
+</table>
