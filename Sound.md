@@ -2,24 +2,47 @@ Item file: aux
 
 ## Structure
 
-### `struct kdop_item`
+<table>
+
+<tr><td>
+<strong><code>struct kdop_item</code></strong>
+</td><td>
 See [[kDOP item]].
 
 Flags I know about: None.
+</td></tr>
 
-### `token snd_data`
+<tr><td>
+<strong><code>token snd_data</code></strong>
+</td><td>
 Unit name, as defined in `/def/world/sound_item_data.sii`.
+</td></tr>
 
-### `float min_distance`
+<tr><td>
+<strong><code>float min_distance</code></strong>
+</td><td>
 Full intensity radius.
+</td></tr>
 
-### `float max_distance`
+<tr><td>
+<strong><code>float max_distance</code></strong>
+</td><td>
 Activation distance.
+</td></tr>
 
-### `u32 sound_flags`
-Bit 0: 3D  
-Bit 1: Looped  
+
+<tr><td>
+<strong><code>u32 sound_flags</code></strong>
+</td><td>
+Bit 0: 3D<br>
+Bit 1: Looped<br> 
 Bit 2: Stream
+</td></tr>
 
-### `u64 node_uid`
+<tr><td>
+<strong><code>u64 node_uid</code></strong>
+</td><td>
 UID of the node of the item.
+</td></tr>
+
+</table>
