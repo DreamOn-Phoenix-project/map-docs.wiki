@@ -3,8 +3,11 @@ Standlone terrain segment.
 Item file: aux.
 
 ## Structure
+<table>
 
-### `struct kdop_item`
+<tr><td>
+<strong><code>struct kdop_item</code></strong>
+</td><td>
 See [[kDOP item]].
 
 Flags I know about:
@@ -33,68 +36,117 @@ Bit 24 and 25: Left -> terrain noise
 Bit 26 and 27: Left -> terrain transition  
 Bit 28: Left -> vegetation collision  
 Bit 29: Left -> no detail vegetation  
+</td></tr>
 
-### `u64 node0_uid`
-### `u64 node1_uid`
+<tr><td>
+<strong><code>u64 node0_uid</code></strong><br>
+<strong><code>u64 node1_uid</code></strong>
+</td><td>
 UID of the backward and forward node of the item.
+</td></tr>
 
-### `float3 node0_offset`
-### `float3 node1_offset`
+<tr><td>
+<strong><code>float3 node0_offset</code></strong><br>
+<strong><code>float3 node1_offset</code></strong>
+</td><td>
 Don't know what this does
+</td></tr>
 
-### `float length`
+<tr><td>
+<strong><code>float length</code></strong>
+</td><td>
+
 Cached length of the terrain segment. See [[Polyline item]].
 
 The minimum length of a terrain is step size / 2.
 
 The maximum length of a terrain is 99999m.
+</td></tr>
 
-### `u32 rnd_seed`
+<tr><td>
+<strong><code>u32 rnd_seed</code></strong>
+</td><td>
 The seed used for placing vegetation.
+</td></tr>
 
-### `token railing`
-### `s16 railing_offset`
+<tr><td>
+<strong><code>token railing</code></strong><br>
+<strong><code>s16 railing_offset</code></strong>
+</td><td>
 Railing model and its offset, multiplied by 100. This is **repeated three times**, since there are three models.
+</td></tr>
 
-**The following parameters are repeated for both sides:**
+<tr><td colspan="2">
+<strong>The following parameters are repeated for the right and left side:</strong>
+</td></tr>
 
-### `u16 right_terrain_size`
+<tr><td>
+<strong><code>u16 right_terrain_size</code></strong>
+</td><td>
 Terrain size, multiplied by 10. Maximum size is 6500.
+</td></tr>
 
-### `token right_profile`
-### `float right_profile_coef`
+<tr><td>
+<strong><code>token right_profile</code></strong><br>
+<strong><code>float right_profile_coef</code></strong>
+</td><td>
 Terrain profile and coefficient.
+</td></tr>
 
-### `token right_prev_profile`
-### `float right_prev_profile_coef`
+<tr><td>
+<strong><code>token right_prev_profile</code></strong><br>
+<strong><code>float right_prev_profile_coef</code></strong>
+</td><td>
 Profile and coeffictient for the _previous_ terrain in the chain.
 
 Not sure why this is cached here, but terrains won't generate properly
 if it's just left blank.
+</td></tr>
 
-### `array_struct vegetation`
+<tr><td>
+<strong><code>array_struct vegetation</code></strong>
+</td><td>
 Three vegetation structs, see [[Vegetation struct]].
+</td></tr>
 
-### `u16 right_dvdm`
-### `u16 right_dvd`
+<tr><td>
+<strong><code>u16 right_dvdm</code></strong><br>
+<strong><code>u16 right_dvd</code></strong>
+</td><td>
 No Detail Vegetation From and To settings, multiplied by 10.
+</td></tr>
 
-### `u16 left_terrain_size` - `u16 left_dvd`
-Same as above for the left side.
+<tr><td colspan="2">
+<strong>End of repeated section</strong>
+</td></tr>
 
-### `u32 veg_sphere_count`
-### `array_struct veg_spheres`
+<tr><td>
+<strong><code>u32 veg_sphere_count</code></strong><br>
+<strong><code>array_struct veg_spheres</code></strong>
+</td><td>
 List of vegetation spheres. See [[Vegetation sphere struct]].
+</td></tr>
 
-### `struct quad_info`
+<tr><td>
+<strong><code>struct quad_info</code></strong>
+</td><td>
 Terrain data. See [[Quad info struct]]. Repeated for right and left side.
+</td></tr>
 
-### `token right_edge`
-### `token right_edge_look`
-### `token left_edge`
-### `token left_edge_look`
+<tr><td>
+<strong><code>token right_edge</code></strong><br>
+<strong><code>token right_edge_look</code></strong><br>
+<strong><code>token left_edge</code></strong><br>
+<strong><code>token left_edge_look</code></strong>
+</td><td>
 Edge models.
+</td></tr>
 
-### `float right_uv_rot`
-### `float left_uv_rot`
+<tr><td>
+<strong><code>float right_uv_rot</code></strong><br>
+<strong><code>float left_uv_rot</code></strong>
+</td><td>
 UV rotation of terrain textures.
+</td></tr>
+
+</table>
