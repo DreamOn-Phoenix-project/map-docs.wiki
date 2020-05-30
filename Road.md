@@ -1,7 +1,12 @@
 Structure of a road item. The item has a base part and a data part.
 
 ## Base part
-### `struct kdop_item`
+<table>
+
+<tr><td>
+<strong><code>struct kdop_item</code></strong>
+</td><td>
+
 See [[kDOP item]].
 
 Flags I know about are:
@@ -35,9 +40,13 @@ Bit 27: No boundary
 Bit 28: Right -> No detail vegetation  
 Bit 29: Left -> No detail vegetation  
 Bit 30: Stretch terrain  
+</td></tr>
 
-### `u32 road_flags`
-Road flags I know about are:
+<tr><td>
+<strong><code>u32 road_flags</code></strong>
+</td><td>
+
+Road flags I know about are:  
 
 Bit 0: Low poly vegetation  
 Bit 1: Superfine  
@@ -60,61 +69,99 @@ Bit 25: Right -> railings -> double-sided
 Bit 26: Left -> railings -> center part only  
 Bit 27: Right -> railings -> center part only  
 Bit 28: GPS avoid
+</td></tr>
 
-### `token road_look`
+<tr><td>
+<strong><code>token road_look</code></strong>
+</td><td>
 Unit name of the road.
+</td></tr>
 
-### `token right_tmpl_variant`
-### `token left_tmpl_variant`
+<tr><td>
+<strong><code>token right_tmpl_variant</code></strong><br>
+<strong><code>token left_tmpl_variant</code></strong>
+</td><td>
 Road variant on the right and left side. 
-If the template isn't split into two lanes, the left side is not used.
 
-### `token right_edge_right`
-### `token right_edge_right`
-### `token left_edge_right`
-### `token left_edge_right`
+If the template isn't split into two lanes, the left side is ignored.
+</td></tr>
+
+<tr><td>
+<strong><code>token right_edge_right</code></strong><br>
+<strong><code>token right_edge_left</code></strong><br>
+<strong><code>token left_edge_right</code></strong><br>
+<strong><code>token left_edge_left</code></strong>
+</td><td>
 Edge models.
+</td></tr>
 
-### `token right_profile`
-Terrain profile on the right side.
+<tr><td>
+<strong><code>token right_profile</code></strong><br>
+<strong><code>float right_profile_coef</code></strong>
+</td><td>
+Terrain profile and coefficient on the right side.
+</td></tr>
 
-### `float right_profile_coef`
-Terrain coefficient on the right side.
+<tr><td>
+<strong><code>token right_profile</code></strong><br>
+<strong><code>float right_profile_coef</code></strong>
+</td><td>
+Terrain profile and coefficient on the left side.
+</td></tr>
 
-### `token left_profile`
-### `float left_profile_coef`
-Same as above for the left side.
+<tr><td>
+<strong><code>token right_tmpl_look</code></strong><br>
+<strong><code>token left_tmpl_look</code></strong>
+</td><td>
+Road look on the right and left side. 
 
-### `token right_tmpl_look`
-Road look on the right side, or the entire road if the template isn't split into two lanes.
+If the template isn't split into two lanes, the left side is ignored.
+</td></tr>
 
-### `token left_tmpl_look`
-Road look on the left side.
-
-### `token road_material`
+<tr><td>
+<strong><code>token road_material</code></strong>
+</td><td>
 Road material for legacy roads. Has no effect on template roads.
+</td></tr>
 
-### `token right_railing`
-### `s16 right_railing_offset`
-### `token left_railing`
-### `s16 left_railing_offset`
+<tr><td>
+<strong><code>token right_railing</code></strong><br>
+<strong><code>s16 right_railing_offset</code></strong><br>
+<strong><code>token left_railing</code></strong><br>
+<strong><code>s16 left_railing_offset</code></strong>
+</td><td>
 Railings and their offset, multiplied by 100. This is **repeated three times** because there are
 three models per side.
+</td></tr>
 
-### `s32 right_road_height`
-### `s32 left_road_height`
-Road height offsets, multiplied by 100. If the road is not split into two lanes, the left offset only affects the left terrain.
+<tr><td>
+<strong><code>s32 right_road_height</code></strong><br>
+<strong><code>s32 left_road_height</code></strong>
+</td><td>
+Road height offsets, multiplied by 100. 
 
-### `u64 node0_uid`
-### `u64 node1_uid`
+If the road is not split into two lanes, the left offset only affects the left terrain.
+</td></tr>
+
+<tr><td>
+<strong><code>u64 node0_uid</code></strong><br>
+<strong><code>u64 node1_uid</code></strong>
+</td><td>
 The UIDs of the backward and forward nodes of the road.
+</td></tr>
 
-### `float length`
+<tr><td>
+<strong><code>float length</code></strong>
+</td><td>
+
 Cached length of the road segment. See [[Polyline item]].
 
 The minimum length of a road is >0.4m for Superfine, 1.25m for High Poly, and 3.75m for normal resolution.
 
 The maximum length of a road is 1000m.
+</td></tr>
+
+</table>
 
 ## Data part
 ### `token overlay_scheme`
