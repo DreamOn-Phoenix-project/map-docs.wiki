@@ -130,7 +130,7 @@ Road material for legacy roads. Has no effect on template roads.
 <strong><code>token left_railing</code></strong><br>
 <strong><code>s16 left_railing_offset</code></strong>
 </td><td>
-Railings and their offset, multiplied by 100. This is **repeated three times** because there are
+Railings and their offset, multiplied by 100. This is <strong>repeated three times</strong> because there are
 three models per side.
 </td></tr>
 
@@ -164,71 +164,132 @@ The maximum length of a road is 1000m.
 </table>
 
 ## Data part
-### `token overlay_scheme`
+
+<table>
+
+<tr><td>
+<strong><code>token overlay_scheme</code></strong>
+</td><td>
 Not sure.
+</td></tr>
 
-**The following parameters are repeated for both sides:**
+<tr><td colspan="2">
+<strong>The following parameters are repeated for the right and left side:</strong>
+</td></tr>
 
-### `token right_model`
-### `s16 right_model_offset`
-### `s16 right_model_dist`
+<tr><td>
+<strong><code>token right_model</code></strong><br>
+<strong><code>s16 right_model_offset</code></strong><br>
+<strong><code>s16 right_model_dist</code></strong>
+</td><td>
 Model name, its offset multiplied by 100 and its distance multiplied by 100.
 
-Appears twice because there are two models per side.
+<strong>Appears twice</strong> because there are two models per side.
+</td></tr>
 
-### `u16 right_terrain_size`
+<tr><td>
+<strong><code>u16 right_terrain_size</code></strong>
+</td><td>
 Terrain size multiplied by 10. Maximum size is 6500.
+</td></tr>
 
-### `array_struct right_vegetation`
+<tr><td>
+<strong><code>array_struct right_vegetation</code></strong>
+</td><td>
 Vegetation settings, see [[Vegetation struct]]. Contains three items.
+</td></tr>
 
-### `token right_sidewalk`
+<tr><td>
+<strong><code>token right_sidewalk</code></strong>
+</td><td>
 Sidewalk for legacy roads.
+</td></tr>
 
-### `struct quad_info`
+<tr><td>
+<strong><code>struct quad_info</code></strong>
+</td><td>
 Terrain data. See [[Quad Info struct]].
+</td></tr>
 
-### `token left_model` - `struct quad_info`
-All of these are the same as above, but for the left side.
+<tr><td colspan="2">
+<strong>End of repeated section</strong>
+</td></tr>
 
-### `token center_material`
-Material for the center terrain, if it exists.
+<tr><td>
+<strong><code>token center_material</code></strong>
+</td><td>
+Material for the center terrain.
+</td></tr>
 
-### `u32 center_material_color`
+<tr><td>
+<strong><code>u32 center_material_color</code></strong>
+</td><td>
 Center mat color as RGBA.
+</td></tr>
 
-### `u32 rnd_seed`
+<tr><td>
+<strong><code>u32 rnd_seed</code></strong>
+</td><td>
 The seed used for placing vegetation.
+</td></tr>
 
-### `token center_vegetation`
+<tr><td>
+<strong><code>token center_vegetation</code></strong>
+</td><td>
 Vegetation type for the center.
+</td></tr>
 
-### `u16 center_veg_density`
+<tr><td>
+<strong><code>u16 center_veg_density</code></strong>
+</td><td>
 Vegetation density, multiplied by 10.
+</td></tr>
 
-### `u8 center_veg_scale`
+<tr><td>
+<strong><code>u8 center_veg_scale</code></strong>
+</td><td>
 Scale of vegetation models.
+
 0 = 80% to 120%; 1 = 60% to 100%; 2 = 50% to 80%; 3 = 100% to 140%.
+</td></tr>
 
-### `u8 center_veg_offset`
+<tr><td>
+<strong><code>u8 center_veg_offset</code></strong>
+</td><td>
 Offset from the road, multiplied by 10.
+</td></tr>
 
-### `u16 left_dvdm`
-### `u16 right_dvdm`
-### `u16 left_dvd`
-### `u16 right_dvd`
+<tr><td>
+<strong><code>u16 left_dvdm</code></strong><br>
+<strong><code>u16 right_dvdm</code></strong><br>
+<strong><code>u16 left_dvd</code></strong><br>
+<strong><code>u16 right_dvd</code></strong>
+</td><td>
 No Detail Vegetation From and To settings, multiplied by 10.
+</td></tr>
 
-### `u32 veg_sphere_count`
-### `array_struct veg_spheres`
+<tr><td>
+<strong><code>u32 veg_sphere_count</code></strong><br>
+<strong><code>array_struct veg_spheres</code></strong>
+</td><td>
 List of vegetation spheres. See [[Vegetation sphere struct]].
+</td></tr>
 
-### `u32 left_add_part_count`
-### `array_token left_add_parts`
-### `u32 right_add_part_count`
-### `array_token right_add_parts`
+
+<tr><td>
+<strong><code>u32 left_add_part_count</code></strong><br>
+<strong><code>array_token left_add_parts</code></strong><br>
+<strong><code>u32 right_add_part_count</code></strong><br>
+<strong><code>array_token right_add_parts</code></strong>
+</td><td>
 List of enabled additional parts.
+</td></tr>
 
-### `float right_uv_rot`
-### `float left_uv_rot`
+<tr><td>
+<strong><code>float right_uv_rot</code></strong><br>
+<strong><code>float left_uv_rot</code></strong>
+</td><td>
 UV rotation of terrain textures.
+</td></tr>
+
+</table>
