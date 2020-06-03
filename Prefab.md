@@ -145,7 +145,7 @@ See [[Vegetation sphere struct]].
 <p><strong><code>token corner_model</code></strong><br>
 <strong><code>token corner_variant</code></strong><br>
 <strong><code>token corner_look</code></strong></p>
-<p>Repeated 4 times, regardless of how many nodes or corners the prefab has.</p>
+<p><strong>Repeated 4 times</strong>, regardless of how many nodes or corners the prefab has.</p>
 </td></tr>
 
 <tr><td>
