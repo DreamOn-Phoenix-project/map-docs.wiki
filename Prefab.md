@@ -103,31 +103,55 @@ Semaphore profile for this prefab.
 </table>
 
 ## Data part
-### `token prefab_look`
+
+<table>
+
+<tr><td>
+<strong><code>token prefab_look</code></strong>
+</td><td>
 The model look.
+</td></tr>
 
-### `array_struct node_infos`
+<tr><td>
+<strong><code>array_struct node_infos</code></strong>
+</td><td>
 One per node. See [[Prefab node struct]].
+</td></tr>
 
-### `u32 vegetation_part_count`
-### `array_struct vegetation_parts`
+<tr><td>
+<strong><code>u32 vegetation_part_count</code></strong><br>
+<strong><code>array_struct vegetation_parts</code></strong>
+</td><td>
 List of vegetation parts.
+</td></tr>
 
-### `u32 rnd_seed`
+<tr><td>
+<strong><code>u32 rnd_seed</code></strong>
+</td><td>
 The seed used for placing vegetation.
+</td></tr>
 
-### `u32 veg_sphere_count`
-### `array_struct veg_spheres`
+<tr><td>
+<strong><code>u32 veg_sphere_count</code></strong><br>
+<strong><code>array_struct veg_spheres</code></strong>
+</td><td>
 See [[Vegetation sphere struct]].
+</td></tr>
 
-### `array_struct corners`
-Corner models:
+<tr><td>
+<strong><code>array_struct corners</code></strong>
+</td><td>
+<p>Corner models:</p>
+<p><strong><code>token corner_model</code></strong><br>
+<strong><code>token corner_variant</code></strong><br>
+<strong><code>token corner_look</code></strong></p>
+<p>Repeated 4 times, regardless of how many nodes or corners the prefab has.</p>
+</td></tr>
 
-#### `token corner_model`
-#### `token corner_variant`
-#### `token corner_look`
-
-Repeated 4 times, regardless of how many nodes or corners the prefab has.
-
-### `array_struct quads`
+<tr><td>
+<strong><code>array_struct quads</code></strong>
+</td><td>
 Terrain data. See [[Quad info struct]].
+</td></tr>
+
+</table>
