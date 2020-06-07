@@ -3,6 +3,11 @@ Item file: base if the sign has a traffic rule associated with it; aux otherwise
 ## Structure
 <table>
 
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
+
 <tr><td>
 <strong><code>struct kdop_item</code></strong>
 </td><td>
