@@ -1,8 +1,12 @@
 The item has a base part and a data part.
 
 ## Base part
-
 <table>
+
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
 
 <tr><td>
 <strong><code>struct kdop_item</code></strong>
@@ -103,8 +107,12 @@ Semaphore profile for this prefab.
 </table>
 
 ## Data part
-
 <table>
+
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
 
 <tr><td>
 <strong><code>token prefab_look</code></strong>
