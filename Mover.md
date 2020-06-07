@@ -1,11 +1,14 @@
 Item file: aux.
 
 ## Structure
+<table>
 
-### `struct kdop_item`
-See [[kDOP item]].
+<tr><td>
+<strong><code>struct kdop_item</code></strong>
+</td><td>
+See [[kDOP item]]. 
 
-Flags I know of are:
+Flags I know about are:
 
 Bit 0: Use curved path  
 Bit 1: Active during day  
@@ -24,35 +27,60 @@ Bit 14: Keep orientation on bounce
 
 Removed flags:  
 Bit 8: Pedestrian
+</td></tr>
 
-### `u32 tags_count`
-### `array_token item_tags`
+<tr><td>
+<strong><code>u32 tags_count</code></strong><br>
+<strong><code>array_token item_tags</code></strong>
+</td><td>
 List of tags.
+</td></tr>
 
-### `token mover_model`
-### `token look`
-Self-explanatory.
+<tr><td>
+<strong><code>token mover_model</code></strong><br>
+<strong><code>token look</code></strong>
+</td><td>
+Unit name of the model and its look.
+</td></tr>
 
-### `float speed`
+<tr><td>
+<strong><code>float speed</code></strong>
+</td><td>
 Speed of the objects. Not sure about the unit.
+</td></tr>
 
-### `float end_delay`
+<tr><td>
+<strong><code>float end_delay</code></strong>
+</td><td>
 Sets for how long objects pause at the end of the path, in seconds.
+</td></tr>
 
-### `float width`
+<tr><td>
+<strong><code>float width</code></strong>
+</td><td>
 The width of the path.
+</td></tr>
 
-### `u32 count`
+<tr><td>
+<strong><code>u32 count</code></strong>
+</td><td>
 Amount of objects on the path.
+</td></tr>
 
-### `u32 lengths_count`
-### `array_float lengths`
-The length of each individual segment. 
+<tr><td>
+<strong><code>u32 lengths_count</code></strong><br>
+<strong><code>array_float lengths</code></strong>
+</td><td>
+<p>The length of each individual segment.</p>
+<p>Movers use a Catmull-Rom spline for curved paths. I haven't yet looked into what happens when a node has Free Rotation enabled.</p>
+</td></tr>
 
-As far as I'm aware, Movers use a Catmull-Rom spline for curved paths. I haven't yet looked into what happens when a node has Free Rotation enabled.
+<tr><td>
+<strong><code>u32 node_count</code></strong><br>
+<strong><code>array_u64 node_uids</code></strong>
+</td><td>
+<p>The UIDs of the mover's nodes.</p>
+<p>The path of the item is determined only by the order of nodes in this list.</p>
+</td></tr>
 
-### `u32 node_count`
-### `array_u64 node_uids`
-The UIDs of the mover's nodes. 
-
-The path of the item is determined solely by the order of nodes in this list.
+<table>
