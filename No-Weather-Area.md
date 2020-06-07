@@ -1,14 +1,26 @@
 Item file: aux.
 
 ## Structure
-### `struct kdop_item`
-See [[kDOP item]].
+<table>
 
+<tr><td>
+<strong><code>struct kdop_item</code></strong>
+</td><td>
+See [[kDOP item]].<br>
 No flags for this item as far as I'm aware.
+</td></tr>
 
-### `float width`
-### `float height`
+<tr><td>
+<strong><code>float width</code></strong><br>
+<strong><code>float height</code></strong>
+</td><td>
 Self-explanatory. Multiplied by 2.
+</td></tr>
 
-### `u64 node_uid`
+<tr><td>
+<strong><code>u64 node_uid</code></strong>
+</td><td>
 UID of the node of this item.
+</td></tr>
+
+<table>
