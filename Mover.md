@@ -9,7 +9,7 @@ Item file: aux.
 </thead>
 
 <tr><td>
-<h4><code>struct kdop_item</code></h4>
+<strong><code>struct kdop_item</code></strong>
 </td><td>
 See [[kDOP item]]. 
 
