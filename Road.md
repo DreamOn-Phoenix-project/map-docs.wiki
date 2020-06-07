@@ -3,6 +3,11 @@ Structure of a road item. The item has a base part and a data part.
 ## Base part
 <table>
 
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
+
 <tr><td>
 <strong><code>struct kdop_item</code></strong>
 </td><td>
@@ -166,6 +171,11 @@ The maximum length of a road is 1000m.
 ## Data part
 
 <table>
+
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
 
 <tr><td>
 <strong><code>token overlay_scheme</code></strong>
