@@ -2,8 +2,17 @@ Item file: aux.
 
 ## Structure
 
-### `struct kdop_item`
-See [[kDOP item]].
+<table>
+
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
+
+<tr><td>
+<strong><code>struct kdop_item</code></strong>
+</td><td>
+See [[kDOP item]]. 
 
 Flags I know about are:
 
@@ -20,25 +29,47 @@ Bit 13: No collision
 Bit 14: No shadows  
 Bit 15: No mirror reflection  
 
-### `token model`
-### `token model_look`
-### `token model_variant`
+</td></tr>
+
+<tr><td>
+<strong><code>token model</code></strong><br>
+<strong><code>token model_look</code></strong><br>
+<strong><code>token model_variant</code></strong>
+</td><td>
 Self-explanatory.
+</td></tr>
 
-### `u32 add_parts_count`
-### `array_token add_parts`
+<tr><td>
+<strong><code>u32 add_parts_count</code></strong><br>
+<strong><code>array_token add_parts</code></strong>
+</td><td>
 List of enabled additional parts.
+</td></tr>
 
-### `u64 node_uid`
+<tr><td>
+<strong><code>u64 node_uid</code></strong>
+</td><td>
 UID of the node of this item.
+</td></tr>
 
-### `float scale_x`
-### `float scale_y`
-### `float scale_z`
+<tr><td>
+<strong><code>float scale_x</code></strong><br>
+<strong><code>float scale_y</code></strong><br>
+<strong><code>float scale_z</code></strong>
+</td><td>
 Relative scale of the model.
+</td></tr>
 
-### `token terrain_material`
+<tr><td>
+<strong><code>token terrain_material</code></strong>
+</td><td>
 Apparently, there are models with terrain?
+</td></tr>
 
-### `u32 terrain_color`
+<tr><td>
+<strong><code>u32 terrain_color</code></strong>
+</td><td>
 Color for said terrain as RGBA.
+</td></tr>
+
+</table>
