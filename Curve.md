@@ -1,9 +1,17 @@
 Item file: aux
 
 ## Structure
+<table>
 
-### `struct kdop_item`
-See [[kDOP item]].
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
+
+<tr><td>
+<strong><code>struct kdop_item</code></strong>
+</td><td>
+See [[kDOP item]]. 
 
 Flags I know about:
 
@@ -19,50 +27,86 @@ Bit 16 to 19: Color variant, 1-indexed. 0 means the curve doesn't have any.
 Bit 20: Low poly vegetation  
 Bit 21: Use linear path  
 Bit 22: Detail vegetation  
+</td></tr>
 
-### `token model`
+<tr><td>
+<strong><code>token model</code></strong>
+</td><td>
 Unit name of the curve model, as defined in `/def/world/curve_model.sii`.
 
 [Here's the official documentation](https://modding.scssoft.com/wiki/Games/ETS2/Modding_guides/1.35#Curve_items) for curve units.
+</td></tr>
 
-### `array_u64 node_uids`
+<tr><td>
+<strong><code>array_u64 node_uids</code></strong>
+</td><td>
 UIDs of the backward and forward node.
+</td></tr>
 
-### `float length`
-Cached length of the segment.
-
+<tr><td>
+<strong><code>float length</code></strong>
+</td><td>
+Cached length of the segment.<br><br>
 The maximum length of a curve segment is 1000m.
+</td></tr>
 
-### `u32 random_seed`
+<tr><td>
+<strong><code>u32 random_seed</code></strong>
+</td><td>
 Seed for vegetation etc.
+</td></tr>
 
-### `float stretch_coef`
+<tr><td>
+<strong><code>float stretch_coef</code></strong>
+</td><td>
 Stretches the model along the path.
+</td></tr>
 
-### `float scale`
+<tr><td>
+<strong><code>float scale</code></strong>
+</td><td>
 Scale of the model. Doesn't affect vegetation models.
+</td></tr>
 
-### `float fixed_step`
+<tr><td>
+<strong><code>float fixed_step</code></strong>
+</td><td>
 TODO. Doesn't affect vegetation models.
+</td></tr>
 
-### `token terrain_material`
-Terrain material for models like `terrain_decal_*m`.
+<tr><td>
+<strong><code>token terrain_material</code></strong>
+</td><td>
+Terrain material for models like <code>terrain_decal_*m</code>.
+</td></tr>
 
-### `u32 terrain_color`
+<tr><td>
+<strong><code>u32 terrain_color</code></strong>
+</td><td>
 Terrain color as RGBA.
+</td></tr>
 
-### `token first_part`
-### `token last_part`
-### `token center_part_variation`
+<tr><td>
+<strong><code>token first_part</code></strong><br>
+<strong><code>token last_part</code></strong><br>
+<strong><code>token center_part_variation</code></strong>
+</td><td>
 Sets the first part, last part and center part.
+</td></tr>
 
-### `token model_look`
+<tr><td>
+<strong><code>token model_look</code></strong>
+</td><td>
 Look of the .pmd, if applicable.
+</td></tr>
 
-### `u32 height_offset_count`
-### `array_float height_offsets`
-With this, you can set offsets for individual elements of the curve.
+<tr><td>
+<strong><code>u32 height_offset_count</code></strong><br>
+<strong><code>array_float height_offsets</code></strong>
+</td><td>
+With this, you can set offsets for individual elements of the curve.<br><br>
+Offsets are applied to elements in order, so if you want the third element to have an offset of 5, for example, the content of the list should be [0; 0; 5].<br><br>
+The editor has no UI element for this feature (that I know of) except for a Reset Offsets button.<br><br>
+</td></tr>
 
-Offsets are applied to elements in order, so if you want the third element to have an offset of 5, for example, the content of the list should be [0; 0; 5].
-
-The editor has no UI element for this feature (that I know of) except for a Reset Offsets button.
+</table>
