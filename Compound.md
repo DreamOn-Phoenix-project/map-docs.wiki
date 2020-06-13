@@ -5,21 +5,41 @@ The editor only allows items of the same group to be compounded. I haven't teste
 It's important to note that the nodes of the compounded items are also contained within this compound item rather than the regular node array at the end of the aux file.
 
 ## Structure
+<table>
 
-### `struct kdop_item`
-See [[kDOP item]].
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
 
-Flags:  
+<tr><td>
+<strong><code>struct kdop_item</code></strong>
+</td><td>
+See [[kDOP item]]. 
+
+Flags:
 Bit 0: Water reflection  
 Bit 1: Ignore cut planes  
+</td></tr>
 
-### `u64 node_uid`
+<tr><td>
+<strong><code>u64 node_uid</code></strong>
+</td><td>
 UID of the compound node.
+</td></tr>
 
-### `u32 child_count`
-### `array_struct children`
+<tr><td>
+<strong><code>u32 child_count</code></strong><br>
+<strong><code>array_struct children</code></strong>
+</td><td>
 Contains the items.
+</td></tr>
 
-### `u32 child_node_count`
-### `array_struct child_nodes`
+<tr><td>
+<strong><code>u32 child_node_count</code></strong><br>
+<strong><code>array_struct child_nodes</code></strong>
+</td><td>
 Contains the nodes of the items.
+</td></tr>
+
+</table>
