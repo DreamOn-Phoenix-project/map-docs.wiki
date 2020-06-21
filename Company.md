@@ -3,32 +3,53 @@ A [[prefab slave item|Prefab#u32-slave_count]] for company prefabs.
 Item file: base.
 
 ## Structure
-### `struct kdop_item`
-See [[kDOP item]].
+<table>
+
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
+
+<tr><td>
+<strong><code>struct kdop_item</code></strong>
+</td><td>
+See [[kDOP item]]. 
 
 Flags I know about:
 
 Bit 31: Always 1.
+</td></tr>
 
-### `token company_name`
+<tr><td>
+<strong><code>token company_name</code></strong>
+</td><td>
 Name of the company.
+</td></tr>
 
-### `token city_name`
-The city this company is in, as defined in `/def/city.sii`.
-
+<tr><td>
+<strong><code>token city_name</code></strong>
+</td><td>
+The city this company is in, as defined in `/def/city.sii`.<br><br>
 If the company is not inside a [[City]] item, the game will complain about it: "Company at position x;y;z is not inside city area".
+</td></tr>
 
-### `u64 prefab_uid`
+<tr><td>
+<strong><code>u64 prefab_uid</code></strong>
+</td><td>
 The UID of the prefab this item is linked to.
+</td></tr>
 
-### `u64 node_uid`
-The UID of the main node of this item.
-
+<tr><td>
+<strong><code>u64 node_uid</code></strong>
+</td><td>
+The UID of the main node of this item.<br><br>
 This node is linked to the CompanyPoint spawn point type of the prefab model.
+</td></tr>
 
-### `u32 node_count`
-### `array_u64 node_uids`
-
+<tr><td>
+<strong><code>u32 node_count</code></strong><br>
+<strong><code>array_u64 node_uids</code></strong>
+</td><td>
 Repeated six times, with UIDs of nodes which represent the following spawn point types:
 
 * UnloadEasy
@@ -37,3 +58,6 @@ Repeated six times, with UIDs of nodes which represent the following spawn point
 * Trailer
 * (unknown)
 * LongTrailer
+</td></tr>
+
+</table>
