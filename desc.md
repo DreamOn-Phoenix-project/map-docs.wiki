@@ -30,7 +30,7 @@ Sectors have flags apparently, but I've never come across one.
 <tr><td>
 <strong><code>token climate_profile</code></strong>
 </td><td>
-Climate profile to use for this sector. Default value is "default". Climates are defined in <code>/def/climate.sii</code>.
+Climate profile to use for this sector. Default value is <code>default</code>. Climates are defined in <code>/def/climate.sii</code>.
 </td></tr>
 
 </table>
