@@ -1,15 +1,36 @@
 The .desc file of a sector. Note that this is the only file which does not contain the usual [[header]].
 
-### `u32 sector_desc_version`
+<table>
+
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
+
+<tr><td>
+<strong><code>u32 sector_desc_version</code></strong>
+</td><td>
 Currently 2.
+</td></tr>
 
-### `fixed2 min_boundary`
-### `fixed2 max_boundary`
-Not sure what these are for. Has something to do with items sticking out the edges of the sector bounds, I think.
+<tr><td>
+<strong><code>fixed2 min_boundary</code></strong><br>
+<strong><code>fixed2 max_boundary</code></strong><br>
+</td><td>
+Not sure what these are for. Has something to do with items sticking out the edges of the sector bounds, I think.<br>
 Default values are (0,0) and (4000,4000).
+</td></tr>
 
-### `u32 flags`
+<tr><td>
+<strong><code>u32 flags</code></strong>
+</td><td>
 Sectors have flags apparently, but I've never come across one.
+</td></tr>
 
-### `token climate_profile`
-Climate profile to use for this sector. Default value is "default". Climates are defined in /def/climate.sii.
+<tr><td>
+<strong><code>token climate_profile</code></strong>
+</td><td>
+Climate profile to use for this sector. Default value is "default". Climates are defined in <code>/def/climate.sii</code>.
+</td></tr>
+
+</table>
