@@ -1,25 +1,42 @@
 The .base and .aux files contain the items and nodes of a sector. The structure of the two files is identical; the only difference is which item types they contain.
 
-### Header
+<table>
+
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
+
+<tr><td>
+<strong>Header</strong>
+</td><td>
 See [[Header]].
+</td></tr>
 
-### `u32 item_count`
-### `array_struct items`
-Contains the items of the sector.
+<tr><td>
+<strong><code>u32 item_count</code></strong><br>
+<strong><code>array_struct items</code></strong>
+</td><td>
+<p>Contains the items of the sector.</p>
 
-.base contains the following item types: 
+<p>.base contains the following item types:<br>
 [[Bus Stop]], [[City]], [[Company]], [[Cut Plane]], [[Ferry]], [[Garage]], [[Map Area]], 
 [[Map Overlay]], [[Prefab]], [[Road]], [[Service]], [[Sign]] (if it has a traffic rule), 
-[[Traffic Area]], [[Trajectory]], [[Trigger]].
+[[Traffic Area]], [[Trajectory]], [[Trigger]].</p>
 
-.aux contains the following item types:
+<p>.aux contains the following item types:<br>
 [[Animated Model]], [[Bezier Patch]], [[Building]], [[Camera Point]], [[Compound]], [[Curve]], 
 [[Far Model]], [[Hinge]], [[Model]], [[Mover]], [[No Weather Area]],
-[[Sign]] (if it doesn't have a traffic rule), [[Sound]], [[Terrain]], [[Walker]].
+[[Sign]] (if it doesn't have a traffic rule), [[Sound]], [[Terrain]], [[Walker]].</p>
 
-Each entry starts with a [[kDOP item]] followed by item-specific data.
+<p>Each entry starts with a [[kDOP item]] followed by item-specific data.</p>
+</td></tr>
 
-### `u32 node_count`
-### `array_struct nodes`
-
+<tr><td>
+<strong><code>u32 node_count</code></strong><br>
+<strong><code>array_struct nodes</code></strong>
+</td><td>
 Contains the [[nodes|Node]] of the items in this file.
+</td></tr>
+
+</table>
