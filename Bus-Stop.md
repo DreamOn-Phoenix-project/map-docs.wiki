@@ -23,7 +23,7 @@ Bit 31: Always 1.
 <tr><td>
 <strong><code>token city_name</code></strong>
 </td><td>
-The city this is a bus stop for, as defined in `/def/city.sii`.<br>
+The city this is a bus stop for, as defined in <code>/def/city.sii</code>.<br>
 The map must contain a [[City]] item with the same token, or the game will log the error "Failed to find city for bus stop".
 </td></tr>
 
