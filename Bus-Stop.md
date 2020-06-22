@@ -3,20 +3,40 @@ A [[prefab slave item|Prefab#u32-slave_count]] which is placed for the BusStatio
 Item file: base.
 
 ## Structure
-### `struct kdop_item`
-See [[kDOP item]].
+<table>
 
-Flags I know about:
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
+
+<tr><td>
+<strong><code>struct kdop_item</code></strong>
+</td><td>
+See [[kDOP item]]. 
+
+Flags:
 
 Bit 31: Always 1.
+</td></tr>
 
-### `token city_name`
-The city this is a bus stop for, as defined in `/def/city.sii`.
-
+<tr><td>
+<strong><code>token city_name</code></strong>
+</td><td>
+The city this is a bus stop for, as defined in `/def/city.sii`.<br>
 The map must contain a [[City]] item with the same token, or the game will log the error "Failed to find city for bus stop".
+</td></tr>
 
-### `u64 prefab_uid`
+<tr><td>
+<strong><code>u64 prefab_uid</code></strong>
+</td><td>
 The UID of the prefab this item is linked to.
+</td></tr>
 
-### `u64 node_uid`
+<tr><td>
+<strong><code>u64 node_uid</code></strong>
+</td><td>
 The UID of the node of this item.
+</td></tr>
+
+</table>
