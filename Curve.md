@@ -13,7 +13,7 @@ Item file: aux
 </td><td>
 See [[kDOP item]]. 
 
-Flags I know about:
+Flags:
 
 Bit 0: Water reflection  
 Bit 1: Ignore cut planes  
