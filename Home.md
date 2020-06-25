@@ -1,1 +1,1 @@
-.
+See [[Map format]].
