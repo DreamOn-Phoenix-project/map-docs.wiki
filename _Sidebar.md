@@ -7,6 +7,7 @@
   * [[Bezier Patch]]
   * [[Building]]
   * [[Bus Stop]]
+  * [[Camera Path]]
   * [[Camera Point]]
   * [[City]]
   * [[Company]]
