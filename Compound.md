@@ -1,4 +1,4 @@
-A container type which groups multiple aux items into a single item and gives them an additional group node.
+A container type which groups multiple aux items into a single item and gives them an additional group node which acts as the parent.
 
 The editor only allows items of the same group to be compounded. I haven't tested what happens if you load a compound with multiple item types.
 
