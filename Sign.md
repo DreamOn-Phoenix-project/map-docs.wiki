@@ -24,7 +24,7 @@ Bit 27: Ignore cut planes
 <tr><td>
 <strong><code>token sign_model</code></strong>
 </td><td>
-Unit name of the sign model as defined in `/def/world/sign.sii`.
+Unit name of the sign model as defined in <code>/def/world/sign.sii</code>.
 </td></tr>
 
 <tr><td>
@@ -59,14 +59,22 @@ For template signs, this is the name of the template, as defined in <code>/def/s
 <tr><td>
 <strong><code>struct sign_override</code></strong>
 </td><td>
-Changed attributes of the template, such as the text content or position of an element. Only exists in the file if the above <code>override_template</code> is not empty.
-</td></tr>
+<p>Changed attributes of the template, such as the text content or position of an element. Only exists in the file if the above <code>override_template</code> is not empty.</p>
+
+<table>
+
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
 
 <tr><td>
 <strong><code>u32 item_count</code></strong><br>
 <strong><code>array_struct items</code></strong>
 </td><td>
 Override items. See [[Sign override struct]].
+</td></tr>
+</table>
 </td></tr>
 
 </table>
