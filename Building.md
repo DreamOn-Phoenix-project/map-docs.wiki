@@ -69,7 +69,7 @@ For some buildings, this stretches the model; for others, it places the elements
 </td><td>
 <p>With this, you can set offsets for individual elements of the building.</p>
 <p>Offsets are applied to elements in order, so if you want the third element to have an offset of 5, for example, the content of the list should be [0; 0; 5].</p>
-<p>The editor has no UI element for this feature (that I know of) except for a Reset Offsets button.</p>
+<p>The editor uses this for the "Snap to ground" tool.</p>
 </td></tr>
 
 </table>
