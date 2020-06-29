@@ -1,6 +1,6 @@
 A container type which groups multiple aux items into a single item and gives them an additional group node.
 
-The editor only allows items of the same group to be compounded. I haven't tested what happens if you load an item with multiple types.
+The editor only allows items of the same group to be compounded. I haven't tested what happens if you load a compound with multiple item types.
 
 It's important to note that the nodes of the compounded items are also contained within this compound item rather than the regular node array at the end of the aux file.
 
