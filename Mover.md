@@ -22,7 +22,7 @@ Bit 3: Bounce at end
 Bit 4: Follow dir  
 Bit 5: Water reflection  
 Bit 6: Ignore cut planes  
-Bit 7: Ignore bounding volume  
+Bit 7: Ignore bounding volume (deprecated)  
 Bit 9: Don't use sound  
 Bit 10: Active during nice weather  
 Bit 11: Active during bad weather  
