@@ -32,7 +32,7 @@ Bit 22: Detail vegetation
 <tr><td>
 <strong><code>token model</code></strong>
 </td><td>
-Unit name of the curve model, as defined in `/def/world/curve_model.sii`.
+Unit name of the curve model, as defined in <code>/def/world/curve_model.sii</code>.
 
 [Here's the official documentation](https://modding.scssoft.com/wiki/Games/ETS2/Modding_guides/1.35#Curve_items) for curve units.
 </td></tr>
