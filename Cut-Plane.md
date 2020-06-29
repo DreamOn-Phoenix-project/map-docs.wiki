@@ -13,9 +13,10 @@ Item file: base.
 </td><td>
 See [[kDOP item]]. 
 
-Flags I know about are:
+Flags:
 
 Bit 0: One side only
+Bit 1: Rotated limits
 
 <tr><td>
 <strong><code>u32 node_count</code></strong><br>
