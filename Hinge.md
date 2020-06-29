@@ -1,0 +1,50 @@
+Quoth the wiki, "Currently unused. It defined object that could be placed on map and be swung by player truck e.g. swing doors."
+
+Crashes the editor.
+
+Item file: aux.
+
+<table>
+
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
+
+<tr><td>
+<strong><code>struct kdop_item</code></strong>
+</td><td>
+See [[kDOP item]]. 
+
+Flags: ?
+</td></tr>
+
+<tr><td>
+<strong><code>token hinge_model</code></strong>
+</td><td>
+Unit name of the hinge model, as defined in <code>/def/world/hinge.sii</code>.
+</td></tr>
+
+<tr><td>
+<strong><code>token model_look_name</code></strong>
+</td><td>
+Look of the model, I guess
+</td></tr>
+
+<tr><td>
+<strong><code>u64 node_uid</code></strong>
+</td><td>
+UID of the node of this item.
+</td></tr>
+
+<tr><td>
+<strong><code>float min_rot</code></strong>
+</td><td>
+?
+</td></tr>
+
+<tr><td>
+<strong><code>float max_rot</code></strong>
+</td><td>
+?
+</td></tr>
