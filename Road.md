@@ -44,7 +44,7 @@ Bit 26: No collision
 Bit 27: No boundary  
 Bit 28: Right -> No detail vegetation  
 Bit 29: Left -> No detail vegetation  
-Bit 30: Stretch terrain  
+Bit 30: Stretch terrain (deprecated)  
 </td></tr>
 
 <tr><td>
