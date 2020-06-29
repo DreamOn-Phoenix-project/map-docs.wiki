@@ -22,7 +22,7 @@ Bit 1: Don't trigger visit
 <tr><td>
 <strong><code>token city</code></strong>
 </td><td>
-Unit name of the city, as defined in `/def/city.sii`.
+Unit name of the city, as defined in <code>/def/city.sii</code>.
 </td></tr>
 
 <tr><td>
