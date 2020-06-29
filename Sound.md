@@ -20,7 +20,7 @@ Flags I know about: None.
 <tr><td>
 <strong><code>token snd_data</code></strong>
 </td><td>
-Unit name, as defined in `/def/world/sound_item_data.sii`.
+Unit name, as defined in <code>/def/world/sound_item_data.sii</code>.
 </td></tr>
 
 <tr><td>
@@ -39,9 +39,12 @@ Activation distance.
 <tr><td>
 <strong><code>u32 sound_flags</code></strong>
 </td><td>
+<p>Previously:<br>
 Bit 0: 3D<br>
 Bit 1: Looped<br> 
-Bit 2: Stream
+Bit 2: Stream</p>
+
+<p>In map version 880, these flags are gone and this field does god knows what now. The value is always 0x110.</p>
 </td></tr>
 
 <tr><td>
