@@ -106,7 +106,7 @@ Look of the .pmd, if applicable.
 </td><td>
 With this, you can set offsets for individual elements of the curve.<br><br>
 Offsets are applied to elements in order, so if you want the third element to have an offset of 5, for example, the content of the list should be [0; 0; 5].<br><br>
-The editor has no UI element for this feature (that I know of) except for a Reset Offsets button.<br><br>
+The editor uses this for the "Snap to ground" tool.
 </td></tr>
 
 </table>
