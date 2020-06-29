@@ -71,7 +71,7 @@ Scale of the model. Doesn't affect vegetation models.
 <tr><td>
 <strong><code>float fixed_step</code></strong>
 </td><td>
-TODO. Doesn't affect vegetation models.
+Specifies at which intervals to repeat the model segment.
 </td></tr>
 
 <tr><td>
