@@ -108,8 +108,8 @@ Terrain profile and coefficient on the right side.
 </td></tr>
 
 <tr><td>
-<strong><code>token right_profile</code></strong><br>
-<strong><code>float right_profile_coef</code></strong>
+<strong><code>token left_profile</code></strong><br>
+<strong><code>float left_profile_coef</code></strong>
 </td><td>
 Terrain profile and coefficient on the left side.
 </td></tr>
