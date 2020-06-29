@@ -78,7 +78,7 @@ The seed used for placing vegetation.
 <strong><code>token railing</code></strong><br>
 <strong><code>s16 railing_offset</code></strong>
 </td><td>
-Railing model and its offset, multiplied by 100. This is **repeated three times**, since there are three models.
+Railing model and its offset, multiplied by 100. This is <strong>repeated three times</strong>, since there are three models.
 </td></tr>
 
 <tr><td colspan="2">
