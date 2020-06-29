@@ -83,7 +83,7 @@ Terrain material for models like <code>terrain_decal_*m</code>.
 <tr><td>
 <strong><code>u32 terrain_color</code></strong>
 </td><td>
-Terrain color as RGBA.
+Custom terrain color as RGBA.
 </td></tr>
 
 <tr><td>
