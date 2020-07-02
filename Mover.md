@@ -76,8 +76,7 @@ Amount of objects on the path.
 <strong><code>u32 lengths_count</code></strong><br>
 <strong><code>array_float lengths</code></strong>
 </td><td>
-<p>The length of each individual segment.</p>
-<p>Movers use a Catmull-Rom spline for curved paths. I haven't yet looked into what happens when a node has Free Rotation enabled.</p>
+<p>Cached length of each individual segment.</p>
 </td></tr>
 
 <tr><td>
