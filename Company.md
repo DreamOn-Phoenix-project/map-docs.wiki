@@ -1,4 +1,4 @@
-A [[prefab slave item|Prefab#u32-slave_count]] for company prefabs.
+A [[prefab slave item|Prefab#u32-slave_count]] for company [[prefab]]s.
 
 Item file: base.
 
@@ -29,8 +29,8 @@ Name of the company.
 <tr><td>
 <strong><code>token city_name</code></strong>
 </td><td>
-The city this company is in, as defined in `/def/city.sii`.<br><br>
-If the company is not inside a [[City]] item, the game will complain about it: "Company at position x;y;z is not inside city area".
+<p>The city this company is in, as defined in <code>/def/city.sii</code>.</p>
+<p>If the company is not inside a [[City]] item, the game will complain about it: "Company at position x;y;z is not inside city area".</p>
 </td></tr>
 
 <tr><td>
@@ -42,8 +42,8 @@ The UID of the prefab this item is linked to.
 <tr><td>
 <strong><code>u64 node_uid</code></strong>
 </td><td>
-The UID of the main node of this item.<br><br>
-This node is linked to the CompanyPoint spawn point type of the prefab model.
+<p>The UID of the main node of this item.</p>
+<p>This node is linked to the CompanyPoint spawn point type of the prefab model.</p>
 </td></tr>
 
 <tr><td>
