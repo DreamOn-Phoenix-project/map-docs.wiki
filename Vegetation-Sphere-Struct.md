@@ -1,15 +1,32 @@
-### `float3 center`
-The position of the sphere.
+## Structure
 
-X is the position along the road in percent (so 0.75 means 3/4 of the way towards the forward node).
+<table>
 
-Y describes the Y position of the sphere in meters relative to the terrain height at the sphere's X/Z coordinates (so 1 means 1 meter above ground).
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
 
-Z describes the position on the axis perpendicular to the road in meters (so 20 means 20 meters into the terrain at X).
+<tr><td>
+<strong><code>float3 center</code></strong>
+</td><td>
+<p>The position of the sphere.</p>
+<p>X is the position along the road in percent (so 0.75 means 3/4 of the way towards the forward node).</p>
+<p>Y describes the Y position of the sphere in meters relative to the terrain height at the sphere's X/Z coordinates (so 1 means 1 meter above ground).</p>
+<p>Z describes the position on the axis perpendicular to the road in meters (so 20 means 20 meters into the terrain at X).</p>
+</td></tr>
 
-### `float radius`
+<tr><td>
+<strong><code>float radius</code></strong>
+</td><td>
 The radius of the sphere.
+</td></tr>
 
-### `u32 type`
-The vegetation modifier to apply inside the sphere.
-1 = No vegetation; 2 = Low poly vegetation; 3 = High poly vegetation.
+<tr><td>
+<strong><code>u32 type</code></strong>
+</td><td>
+<p>The vegetation modifier to apply inside the sphere.</p>
+<p>1 = No vegetation; 2 = Low poly vegetation; 3 = High poly vegetation.</p>
+</td></tr>
+
+</table>
