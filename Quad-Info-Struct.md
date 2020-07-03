@@ -78,7 +78,7 @@ Nibble 7: Vegetation type override. Normal = 0; No detail vegetation = 1; No veg
 <tr><td>
 <strong><code>u32 offset_count</code></strong>
 </td><td>
-Amount of vertex offsets created by the vertex tool.
+Amount of terrain vertex offsets created by the vertex tool.
 </td></tr>
 
 <tr><td colspan="2">
