@@ -1,32 +1,52 @@
 ## Structure
+<table>
 
-### `u64 uid`
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
+
+<tr><td>
+<strong><code>u64 uid</code></strong>
+</td><td>
 The UID of the node.
+</td></tr>
 
-### `fixed3 position`
+<tr><td>
+<strong><code>fixed3 position</code></strong>
+</td><td>
 The position of the node (global, not relative to the sector) multiplied by 256. 
+</td></tr>
 
-### `quaternion rotation`
+<tr><td>
+<strong><code>quaternion rotation</code></strong>
+</td><td>
 The rotation of the node.
+</td></tr>
 
-### `u64 backward_item_uid`
-### `u64 forward_item_uid`
-UIDs of the backward and forward items. 
+<tr><td>
+<strong><code>u64 backward_item_uid</code></strong><br>
+<strong><code>u64 forward_item_uid</code></strong>
+</td><td>
+<p>UIDs of the backward and forward items.</p>
+<p>For polyline items such as [[roads|Road]], the backward item is the road "behind" the node and
+the forward item is the road "in front of" the node in direction of the road.</p>
+<p>For [[prefabs|Prefab]], nodes with nothing attached to them hold the prefab as forward item. When something is attached to them, the prefab becomes the backward item and the attached item becomes the forward item - unless it's the origin node, where it's the other way around because it's a red node.</p>
+<p>For single node items, the item is the forward item.</p>
+</td></tr>
 
-For polyline items such as roads, the backward item is the road "behind" the node and
-the forward item is the road "in front of" the node in direction of the road.
-
-For prefabs, nodes with nothing attached to them hold the prefab as forward item. When something is attached to them, the prefab becomes the backward item and the attached item becomes the forward item - unless it's the origin node, where it's the other way around because it's a red node.
-
-For single node items, the item is the forward item.
-
-### `u32 flags`
-Flags I know of are:  
+<tr><td>
+<strong><code>u32 flags</code></strong>
+</td><td>
+Flags:  
 
 Bit 0: Is red node  
 Bit 1: Is country border  
 Bit 2: Free rotation  
-Byte 1: Forward country  
-Byte 2: Backward country
+Byte 1: Forward country ID  
+Byte 2: Backward country ID
 
-Country IDs can be found in `/def/country`.
+Country IDs can be found in <code>/def/country</code>.
+</td></tr>
+
+</table>
