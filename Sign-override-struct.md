@@ -24,7 +24,7 @@ The name of the sign area that is being changed (e.g. "ml7"), as defined by its 
 <strong><code>array_struct attributes</code></strong>
 </td><td>
 <p>Overridden attributes of this sign item.</p>
-<p>For each attribute:</p>
+<p><strong>For each attribute:</strong></p>
 
 <table>
 
