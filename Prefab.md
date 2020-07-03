@@ -123,7 +123,7 @@ The model look.
 <tr><td>
 <strong><code>array_struct node_infos</code></strong>
 </td><td>
-One per node. See [[Prefab node struct]].
+<strong>One per node</strong>. See [[Prefab node struct]].
 </td></tr>
 
 <tr><td>
