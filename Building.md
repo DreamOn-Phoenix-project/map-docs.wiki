@@ -31,7 +31,6 @@ Byte 2: Color variant, 1-indexed. 0 means the scheme doesn't have any.
 Unit name of the building scheme.
 </td></tr>
 
-
 <tr><td>
 <strong><code>token look_override</code></strong>
 </td><td>
@@ -47,7 +46,7 @@ UIDs of the backward and forward node.
 <tr><td>
 <strong><code>float length</code></strong>
 </td><td>
-Cached length of this segment, see [[Polyline item]].
+Cached length of this segment; see [[Polyline item]].
 </td></tr>
 
 <tr><td>
