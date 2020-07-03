@@ -1,4 +1,4 @@
-The data file of a sector contains data for [[Road]] and [[Prefab]] items which is unimportant to game logic, such as terrain and vegetation.
+The .data file of a sector contains data for [[Road]] and [[Prefab]] items which is unimportant to game logic, such as terrain and vegetation.
 
 The file contains a [[Header]] followed by the .data payloads of the items. Each entry consists of 
 
