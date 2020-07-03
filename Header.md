@@ -1,4 +1,4 @@
-The header of .mbd, .base, .aux and .data files contains the following:
+The header of [[.mbd|mbd]], [[.base|base and aux]], [[.aux|base and aux]] and [[.data|data]] files contains the following:
 
 <table>
 
