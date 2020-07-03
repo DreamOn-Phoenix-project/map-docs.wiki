@@ -4,6 +4,8 @@ Crashes the editor.
 
 Item file: aux.
 
+## Structure
+
 <table>
 
 <thead>
