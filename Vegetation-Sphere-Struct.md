@@ -8,7 +8,7 @@
 </thead>
 
 <tr><td>
-<strong><code>float3 center</code></strong>
+<strong><code>float3&nbsp;center</code></strong>
 </td><td>
 <p>The position of the sphere.</p>
 <p>X is the position along the road in percent (so 0.75 means 3/4 of the way towards the forward node).</p>
@@ -17,13 +17,13 @@
 </td></tr>
 
 <tr><td>
-<strong><code>float radius</code></strong>
+<strong><code>float&nbsp;radius</code></strong>
 </td><td>
 The radius of the sphere.
 </td></tr>
 
 <tr><td>
-<strong><code>u32 type</code></strong>
+<strong><code>u32&nbsp;type</code></strong>
 </td><td>
 <p>The vegetation modifier to apply inside the sphere.</p>
 <p>1 = No vegetation; 2 = Low poly vegetation; 3 = High poly vegetation.</p>
