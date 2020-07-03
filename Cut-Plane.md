@@ -15,7 +15,7 @@ See [[kDOP item]].
 
 Flags:
 
-Bit 0: One side only
+Bit 0: One side only  
 Bit 1: Rotated limits
 
 <tr><td>
