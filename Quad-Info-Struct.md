@@ -1,21 +1,34 @@
-The `quad_info` struct holds terrain data for various items.
+The `quad_info` struct defines the properties of generated terrain quads for various items.
 
-### `u16 material_count`
-### `token material` (repeated)
+## Structure
+<table>
+
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
+
+<tr><td>
+<strong><code>u16 material_count</code></strong><br>
+<strong><code>token&nbsp;material</code>&nbsp;(repeated)</strong><br>
+</td><td>
 The list of materials applied on this terrain. The first entry is the main material.
+</td></tr>
 
-### `u16 color_count`
-### `u32 color` (repeated) 
+<tr><td>
+<strong><code>u16 color_count</code></strong><br>
+<strong><code>u32 color</code> (repeated)</strong><br>
+</td><td>
 The list of colors applied to this terrain, as RGBA. By default, this list only contains white.
+</td></tr>
 
-### `u16 size_x: 7`
-The amount of terrain quad rows.
-
-### `u16 size_y: 7`
-The amount of terrain quad columns.
-
-The grid size of a terrain is determined by the item's length and settings and
-can't be set freely. The game will complain about it if you do. They are calculated as follows:
+<tr><td>
+<strong><code>u16 size_x</code></strong><br>
+<strong><code>u16 size_y</code></strong>
+</td><td>
+<p>The amount of terrain quad rows and columns.</p>
+<p>The grid size of a terrain is determined by the item's length and settings and
+can't be set freely. The game will complain about it if you do. They are calculated as follows:</p>
 
 #### Rows
 
@@ -28,11 +41,17 @@ With a terrain size of 10, for example, you get 5 rows: 1 + 1 + 1 + 2 + 6.
 #### Columns
 
 TODO: Complete this section
+</td></tr>
 
-### `u32 storage_size`
+<tr><td>
+<strong><code>u32 storage_size</code></strong>
+</td><td>
 Total amount of terrain quads (the above two values multiplied).
+</td></tr>
 
-### `u32 data` (repeated)
+<tr><td>
+<strong><code>u32 data</code> (repeated)</strong>
+</td><td>
 Now we get into the actual quad data; one uint per quad. 
 
 Data is stored as [nibbles](https://en.wikipedia.org/wiki/Nibble).
@@ -52,23 +71,64 @@ Nibble 5: Top left color.
 Nibble 6: Top right color.
 
 Nibble 7: Vegetation type override. Normal = 0; No detail vegetation = 1; No vegetation = 2.
+</td></tr>
 
-### `u32 offset_count`
-Amount of offets created by the vertex tool.
+<tr><td colspan="2"><hr></td></tr>
 
-The following three values are repeated for each:
+<tr><td>
+<strong><code>u32 offset_count</code></strong>
+</td><td>
+Amount of vertex offsets created by the vertex tool.
+</td></tr>
 
-### `u16 offset_pos_x`
-### `u16 offset_pos_y`
+<tr><td colspan="2">
+<strong>The following three fields are repeated for each offset:</strong>
+</td></tr>
+
+<tr><td>
+<strong><code>u16 offset_pos_x</code></strong><br>
+<strong><code>u16 offset_pos_y</code></strong><br>
+</td><td>
 Position of the quad corner in the grid.
+</td></tr>
 
-### `float3 data`
+<tr><td>
+<strong><code>float3 data</code></strong>
+</td><td>
 The overridden position of the quad, relative to its unmodified position.
+</td></tr>
 
-### `u32 normal_count`
+<tr><td colspan="2">
+<strong>End of repeated section</strong>
+</td></tr>
 
+<tr><td colspan="2"><hr></td></tr>
+
+<tr><td>
+<strong><code>u32 normal_count</code></strong>
+</td><td>
 Not sure what these normals do exactly, but the structure is the same as above.
+</td></tr>
 
-### `u16 normal_pos_x`
-### `u16 normal_pos_y`
-### `float3 data`
+<tr><td colspan="2">
+<strong>The following three fields are repeated for each normal:</strong>
+</td></tr>
+
+<tr><td>
+<strong><code>u16 offset_pos_x</code></strong><br>
+<strong><code>u16 offset_pos_y</code></strong><br>
+</td><td>
+Position of the quad corner in the grid.
+</td></tr>
+
+<tr><td>
+<strong><code>float3 data</code></strong>
+</td><td>
+The overridden normal.
+</td></tr>
+
+<tr><td colspan="2">
+<strong>End of repeated section</strong>
+</td></tr>
+
+</table>
