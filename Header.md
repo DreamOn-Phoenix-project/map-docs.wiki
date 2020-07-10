@@ -10,7 +10,7 @@ The header of [[.mbd|mbd]], [[.base|base and aux]], [[.aux|base and aux]] and [[
 <tr><td>
 <strong><code>u32 core_map_version</code></strong>
 </td><td>
-The [[map format version]]. The current version as of 1.36.1 is 876.
+The [[map format version]]. The current version as of 1.38 is 880.
 </td></tr>
 
 <tr><td>
