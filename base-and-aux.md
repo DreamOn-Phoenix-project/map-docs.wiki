@@ -15,7 +15,7 @@ See [[Header]].
 
 <tr><td>
 <strong><code>u32 item_count</code></strong><br>
-<strong><code>array_struct items</code></strong>
+<strong><code>array_struct&nbsp;items</code></strong>
 </td><td>
 <p>Contains the items of the sector.</p>
 
@@ -34,7 +34,7 @@ See [[Header]].
 
 <tr><td>
 <strong><code>u32 node_count</code></strong><br>
-<strong><code>array_struct nodes</code></strong>
+<strong><code>array_struct&nbsp;nodes</code></strong>
 </td><td>
 Contains the [[nodes|Node]] of the items in this file.
 </td></tr>
