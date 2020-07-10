@@ -20,7 +20,7 @@ The UID of the item.
 </td></tr>
 
 <tr><td>
-<strong><code>struct kdop</code></strong>
+<strong><h5><code>struct kdop</code></h5></strong>
 </td><td>
 
 The kDOP bounding box of the item, used for rendering and collision detection.
