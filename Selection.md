@@ -22,8 +22,8 @@ See [[Header]].
 <strong><code>s32 origin_y</code></strong><br>
 <strong><code>s32 origin_z</code></strong><br>
 </td><td>
-<p>Origin point of the items, multiplied by 256.</p>
-<p>TODO asdfasdfasdf</p>
+<p>Origin / center point of the items, multiplied by 256.</p>
+<p>Basically, if you import a .sbd with the editor, this vector will be subtracted from all node positions.</p>
 </td></tr>
 
 <tr><td>
