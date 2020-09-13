@@ -5,7 +5,7 @@ I'll be using the output of the editor console command `edit_save_text` as a gui
 Nothing in this wiki is guaranteed to be 100% accurate; I'm just piecing things together as I go.
 
 ## [[.mbd|mbd]]
-The root of a map is the [[.mbd|mbd]] file `(mapname).mbd`. It contains some global settings, such as the scale of the map.
+The root of a map is the [[.mbd|mbd]] file `(mapname).mbd`. It contains various global settings such as the scale of the map.
 
 ## Sectors
 The content of a map is divided into individual sectors stored in a subfolder with the same name as the map.
