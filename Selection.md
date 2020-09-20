@@ -1,4 +1,4 @@
-A selection file (`.sbd`, "selection binary data") holds map items and nodes in almost the same format as sector file. 
+A selection file (`.sbd`, "selection binary data") holds map items and nodes in almost the same format as a sector file. 
 
 It is used in the game for creating [random events](https://modding.scssoft.com/wiki/Documentation/Engine/Random_Road_Events).
 
