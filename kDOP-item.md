@@ -29,8 +29,8 @@ See [[kDOP bounding box]].
 <strong><code>u32 flags</code></strong>
 </td><td>
 Even though this flag field is technically part of the <code>kdop_item</code>, 
-it's the main flag field for every item, and a lot of them don't actually relate
-to the bounding box in any way.
+it's the main flag field for every item, and a lot of the flags don't actually relate
+to the bounding box itself in any way.
 </td></tr>
 
 <tr><td>
