@@ -36,7 +36,7 @@ kDOP bounds of all items (probably). See [[kDOP bounding box]].
 <strong><code>u32 item_count</code></strong><br>
 <strong><code>u32 node_count</code></strong>
 </td><td>
-Amount of items and nodes. Here, both of these are at the top for some reason, with the lists following after.
+Amount of items and nodes. In this file, both of these are at the top for some reason, with the lists following after.
 </td></tr>
 
 <tr><td>
