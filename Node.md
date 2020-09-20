@@ -32,7 +32,7 @@ The rotation of the node.
 <p>For polyline items such as [[roads|Road]], the backward item is the road "behind" the node and
 the forward item is the road "in front of" the node.</p>
 <p>For [[prefabs|Prefab]], nodes with nothing attached to them hold the prefab as forward item. When something is attached to them, the prefab becomes the backward item and the attached item becomes the forward item - unless it's the origin node, where it's the other way around because it's a red node.</p>
-<p>For single node items, the item is the forward item.</p>
+<p>For single node items, the forward item is the item and the backward item is null.</p>
 </td></tr>
 
 <tr><td>
