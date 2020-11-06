@@ -21,3 +21,10 @@ Current DLC guard values:
 * 6 = Oregon and Washington
 * 7 = Utah
 * 8 = New Mexico and Utah
+* 9 = Idaho
+* 10 = Idaho and Oregon
+* 11 = Idaho and Utah
+* 12 = Idaho and Washington
+* 13 = Colorado
+* 14 = Colorado and New Mexico
+* 15 = Colorado and Utah
