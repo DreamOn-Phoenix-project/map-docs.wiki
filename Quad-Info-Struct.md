@@ -9,10 +9,13 @@ The `quad_info` struct defines the properties of generated terrain quads for var
 </thead>
 
 <tr><td>
-<strong><code>u16 material_count</code></strong><br>
-<strong><code>token&nbsp;material</code>&nbsp;(repeated)</strong><br>
+<strong><code>u16 material_count</code></strong><br><br>
+<strong>for each:</strong>
+<strong><code>token&nbsp;material</code></strong><br>
+<strong><code>u16 material_rot</code></strong><br>
 </td><td>
-The list of materials applied on this terrain. The first entry is the main material.
+<p>The list of materials applied on this terrain. The first entry is the main material.</p>
+<p><code>material_rot</code> is the UV rotation of the material texture.</p>
 </td></tr>
 
 <tr><td>
