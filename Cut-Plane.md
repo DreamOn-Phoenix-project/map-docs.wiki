@@ -17,6 +17,8 @@ Flags:
 
 Bit 0: One side only  
 Bit 1: Rotated limits
+Byte 2: Start node angle as sbyte; divided by 3; must be between -180 and 180.
+Byte 3: End node angle; same as above.
 
 <tr><td>
 <strong><code>u32 node_count</code></strong><br>
