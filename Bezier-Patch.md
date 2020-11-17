@@ -41,12 +41,6 @@ Amount of terrain quad columns and rows the generated terrain will have.
 </td></tr>
 
 <tr><td>
-<strong><code>float uv_rotation</code></strong>
-</td><td>
-UV rotation of terrain textures.
-</td></tr>
-
-<tr><td>
 <strong><code>u64 node_uid</code></strong>
 </td><td>
 UID of the node of this item.
