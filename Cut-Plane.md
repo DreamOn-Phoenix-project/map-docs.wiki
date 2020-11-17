@@ -24,7 +24,8 @@ Byte 3: End node angle; same as above.
 <strong><code>u32 node_count</code></strong><br>
 <strong><code>array_u64 node_uids</code></strong>
 </td><td>
-UIDs of nodes of this item.
+<p>UIDs of nodes of this item.</p>
+<p>The path of the item is determined only by the order of nodes in this list.</p>
 </td></tr>
 
 </table>
