@@ -123,7 +123,8 @@ The model look.
 <tr><td>
 <strong><code>array_struct node_infos</code></strong>
 </td><td>
-<strong>One per node</strong>. See [[Prefab node struct]].
+<p>See [[Prefab node struct]].</p>
+<p><strong>Repeated 6 times</strong>, regardless of how many nodes or corners the prefab has.</p>
 </td></tr>
 
 <tr><td>
@@ -153,13 +154,14 @@ See [[Vegetation sphere struct]].
 <p><strong><code>token corner_model</code></strong><br>
 <strong><code>token corner_variant</code></strong><br>
 <strong><code>token corner_look</code></strong></p>
-<p><strong>Repeated 4 times</strong>, regardless of how many nodes or corners the prefab has.</p>
+<p><strong>Repeated 6 times</strong>, regardless of how many nodes or corners the prefab has.</p>
 </td></tr>
 
 <tr><td>
 <strong><code>array_struct quads</code></strong>
 </td><td>
-Terrain data. See [[Quad info struct]].
+<p>Terrain data. See [[Quad info struct]].</p>
+<p><strong>Repeated 6 times</strong>, regardless of how many nodes or corners the prefab has.</p>
 </td></tr>
 
 </table>
