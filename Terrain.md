@@ -15,7 +15,7 @@ Item file: aux.
 </td><td>
 See [[kDOP item]].
 
-Flags I know about:
+Flags:
 
 Bit 0 and 1: Right -> terrain noise  
 0 = 100%; 1 = 50%; 2 = 0%.
