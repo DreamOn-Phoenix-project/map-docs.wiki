@@ -147,11 +147,4 @@ Terrain data. See [[Quad info struct]]. Repeated for right and left side.
 Edge models.
 </td></tr>
 
-<tr><td>
-<strong><code>float right_uv_rot</code></strong><br>
-<strong><code>float left_uv_rot</code></strong>
-</td><td>
-UV rotation of terrain textures.
-</td></tr>
-
 </table>
