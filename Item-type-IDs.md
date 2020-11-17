@@ -31,3 +31,4 @@ The map format uses the following item IDs:
 * [[Far Model]] = 0x2B  
 * [[Curve]] = 0x2C 
 * [[Camera Path]] = 0x2D
+* [[Cutscene]] = 0x2E
