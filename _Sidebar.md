@@ -14,6 +14,7 @@
   * [[Compound]]
   * [[Curve]]
   * [[Cut Plane]]
+  * [[Cutscene]]
   * [[Far Model]]
   * [[Ferry]]
   * [[Garage]]
