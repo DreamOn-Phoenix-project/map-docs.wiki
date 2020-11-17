@@ -20,7 +20,7 @@ See [[Header]].
 <p>Contains the items of the sector.</p>
 
 <p>.base contains the following item types:<br>
-[[Bus Stop]], [[City]], [[Company]], [[Cut Plane]], [[Ferry]], [[Garage]], [[Map Area]], 
+[[Bus Stop]], [[City]], [[Company]], [[Cut Plane]], [[Cutscene]], [[Ferry]], [[Garage]], [[Map Area]], 
 [[Map Overlay]], [[Prefab]], [[Road]], [[Service]], [[Sign]] (if it has a traffic rule), 
 [[Traffic Area]], [[Trajectory]], [[Trigger]].</p>
 
