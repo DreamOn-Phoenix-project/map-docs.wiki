@@ -21,12 +21,6 @@ Detail Vegetation From and To values, multiplied by 10.
 </td></tr>
 
 <tr><td>
-<strong><code>float uv_rotation</code></strong>
-</td><td>
-UV rotation of terrain textures.
-</td></tr>
-
-<tr><td>
 <strong>Two Vegetation structs</strong>
 </td><td>
 See [[Vegetation struct]].
