@@ -14,7 +14,7 @@ Item file: aux
 </td><td>
 See [[kDOP item]].
 
-Flags I know about: None.
+Flags: None.
 </td></tr>
 
 <tr><td>
