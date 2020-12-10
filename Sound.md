@@ -44,7 +44,7 @@ Bit 0: 3D<br>
 Bit 1: Looped<br> 
 Bit 2: Stream</p>
 
-<p>In map version 880, these flags are gone and this field does god knows what now. The value is always 0x110.</p>
+<p>As of map version 880, these flags are gone and this field does god knows what now. The value is always 0x110.</p>
 </td></tr>
 
 <tr><td>
