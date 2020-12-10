@@ -14,7 +14,7 @@ Structure of a road item. The item has a base part and a data part.
 
 See [[kDOP item]].
 
-Flags I know about are:
+Flags:
 
 Bits 0 and 1: Left -> terrain noise   
 Bits 2 and 3: Right -> terrain noise    
