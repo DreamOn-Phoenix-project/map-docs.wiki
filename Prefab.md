@@ -13,7 +13,7 @@ The item has a base part and a data part.
 </td><td>
 See [[kDOP item]]. 
 
-Flags I know about are:
+Flags:
 
 Bit 0: Is tunnel    
 Bit 1: Custom semaphores    
