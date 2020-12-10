@@ -13,7 +13,7 @@ Item file: base if the sign has a traffic rule associated with it; aux otherwise
 </td><td>
 See [[kDOP item]].
 
-Flags I know about are:
+Flags:
 
 Bit 24: Follow road direction  
 Bit 26: Water reflection  
