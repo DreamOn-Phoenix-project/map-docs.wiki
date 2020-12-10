@@ -13,7 +13,7 @@ Item file: aux.
 </td><td>
 See [[kDOP item]]. 
 
-Flags I know about are:
+Flags:
 
 Bit 0: Use curved path  
 Bit 1: Active during day  
