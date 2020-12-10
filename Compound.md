@@ -18,6 +18,7 @@ It's important to note that the nodes of the compounded items are also contained
 See [[kDOP item]]. 
 
 Flags:
+
 Bit 0: Water reflection  
 Bit 1: Ignore cut planes  
 </td></tr>
