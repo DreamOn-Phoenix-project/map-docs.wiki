@@ -14,7 +14,7 @@ Item file: aux.
 </td><td>
 See [[kDOP item]]. 
 
-Flags I know about are:
+Flags:
 
 Bit 0: Left hand traffic  
 Bit 1: Water reflection  
