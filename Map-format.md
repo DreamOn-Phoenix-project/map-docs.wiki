@@ -15,7 +15,7 @@ Each sector has a size of 4000×4000 units (1 unit = 1 meter) and consists of fo
 
 * the [.base and .aux](https://github.com/sk-zk/map-docs/wiki/base-and-aux) files, which contain the items and nodes of the sector.
  The structure of the two files is identical; the only difference is which item types they contain.
-* the [[.data|data]] file, which contains the cosmetic stuff for Road and Prefab
+* the [[.data|data]] file, which contains the cosmetic stuff for [[Road]] and [[Prefab]]
  items specifically.
 * the [[.desc|desc]] file, which contains data about the sector itself.
 
