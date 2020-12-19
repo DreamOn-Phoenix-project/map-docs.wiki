@@ -20,6 +20,8 @@ Each sector has a size of 4000×4000 units (1 unit = 1 meter) and consists of fo
 * the [[.desc|desc]] file, which contains data about the sector itself.
 
 ## Data types
+Two things I should mention:
+
 The regular string type in this format is a pascal string where the length prefix is a uint64.
 
 A [[token]] is an 8-byte string-ish type of up to 12 characters from a limited charset. It's used as an identifier throughout the engine.
