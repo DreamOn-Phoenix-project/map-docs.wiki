@@ -51,8 +51,6 @@ Bit 30: Stretch terrain (deprecated)
 <strong><code>u32 road_flags</code></strong>
 </td><td>
 
-Road flags I know about are:  
-
 Bit 0: Low poly vegetation  
 Bit 1: Superfine  
 Bit 2: Ignore cut planes  
