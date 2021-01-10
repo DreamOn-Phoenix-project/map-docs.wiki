@@ -102,7 +102,7 @@ Look of the .pmd, if applicable.
 
 <tr><td>
 <strong><code>u32 height_offset_count</code></strong><br>
-<strong><code>array_float height_offsets</code></strong>
+<strong><code>array_float&nbsp;height_offsets</code></strong>
 </td><td>
 With this, you can set offsets for individual elements of the curve.<br><br>
 Offsets are applied to elements in order, so if you want the third element to have an offset of 5, for example, the content of the list should be [0; 0; 5].<br><br>
