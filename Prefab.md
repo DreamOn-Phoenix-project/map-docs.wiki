@@ -44,7 +44,7 @@ The model variant.
 </td></tr>
 
 <tr><td>
-<strong><code>u32 add_parts_count</code></strong><br>
+<strong><code>u32&nbsp;add_parts_count</code></strong><br>
 <strong><code>array_token add_parts</code></strong>
 </td><td>
 A list of enabled additional parts.
