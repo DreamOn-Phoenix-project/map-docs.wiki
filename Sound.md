@@ -30,7 +30,7 @@ Full intensity radius.
 </td></tr>
 
 <tr><td>
-<strong><code>float max_distance</code></strong>
+<strong><code>float&nbsp;max_distance</code></strong>
 </td><td>
 Activation distance.
 </td></tr>
