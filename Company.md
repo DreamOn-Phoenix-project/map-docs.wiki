@@ -13,11 +13,9 @@ Item file: base.
 <tr><td>
 <strong><code>struct kdop_item</code></strong>
 </td><td>
-See [[kDOP item]]. 
-
-Flags:
-
-Bit 31: Always 1.
+<p>See [[kDOP item]].</p>
+<p>Flags:</p>
+<p>Bit 31: Always 1.</p>
 </td></tr>
 
 <tr><td>
@@ -48,7 +46,7 @@ The UID of the prefab this item is linked to.
 
 <tr><td>
 <strong><code>u32 node_count</code></strong><br>
-<strong><code>array_u64 node_uids</code></strong>
+<strong><code>array_u64&nbsp;node_uids</code></strong>
 </td><td>
 Repeated six times, with UIDs of nodes which represent the following spawn point types:
 
