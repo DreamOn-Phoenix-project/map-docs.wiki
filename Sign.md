@@ -53,7 +53,7 @@ See [[Sign board struct]].
 <tr><td>
 <strong><code>string&nbsp;override_template</code></strong>
 </td><td>
-For template signs, this is the name of the template, as defined in <code>/def/sign/templates.sii</code>. This is not a token, but the full unit name as string, e.g. <code>"sign_templ.it_51"</code>.
+For template signs, this is the name of the template, as defined in <code>/def/sign/templates.sii</code>. This is not a token, but the full unit name as a string, e.g. <code>"sign_templ.it_51"</code>.
 </td></tr>
 
 <tr><td>
