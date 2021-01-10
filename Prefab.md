@@ -99,7 +99,7 @@ Terrain profile and coefficient for the terrain assigned to this node.
 </td></tr>
 
 <tr><td>
-<strong><code>token semaphore_profile</code></strong>
+<strong><code>token&nbsp;semaphore_profile</code></strong>
 </td><td>
 Semaphore profile for this prefab.
 </td></tr>
