@@ -60,7 +60,7 @@ Vegetation, see [[Vegetation struct]]. <strong>Repeated three times.</strong>
 
 <tr><td>
 <strong><code>u32 veg_sphere_count</code></strong><br>
-<strong><code>array_struct veg_spheres</code></strong>
+<strong><code>array_struct&nbsp;veg_spheres</code></strong>
 </td><td>
 List of vegetation spheres. See [[Vegetation sphere struct]].
 </td></tr>
