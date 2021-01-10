@@ -40,7 +40,7 @@ UID of the node of this item.
 </td></tr>
 
 <tr><td>
-<strong><code>float3 unload_offset</code></strong>
+<strong><code>float3&nbsp;unload_offset</code></strong>
 </td><td>
 Modifies where the player spawns when arriving here, I guess?
 </td></tr>
