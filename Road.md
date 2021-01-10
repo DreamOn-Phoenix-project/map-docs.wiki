@@ -129,7 +129,7 @@ Road material for legacy roads. Has no effect on template roads.
 
 <tr><td>
 <strong><code>token right_railing</code></strong><br>
-<strong><code>s16 right_railing_offset</code></strong><br>
+<strong><code>s16&nbsp;right_railing_offset</code></strong><br>
 <strong><code>token left_railing</code></strong><br>
 <strong><code>s16 left_railing_offset</code></strong>
 </td><td>
