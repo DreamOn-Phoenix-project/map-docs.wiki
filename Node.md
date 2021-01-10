@@ -25,7 +25,7 @@ The rotation of the node.
 </td></tr>
 
 <tr><td>
-<strong><code>u64 backward_item_uid</code></strong><br>
+<strong><code>u64&nbsp;backward_item_uid</code></strong><br>
 <strong><code>u64 forward_item_uid</code></strong>
 </td><td>
 <p>UIDs of the backward and forward items.</p>
