@@ -19,7 +19,7 @@ No flags for this item as far as I'm aware.
 <strong><code>float width</code></strong><br>
 <strong><code>float height</code></strong>
 </td><td>
-Self-explanatory. Multiplied by 2.
+Width and height of the area. Multiplied by 2.
 </td></tr>
 
 <tr><td>
