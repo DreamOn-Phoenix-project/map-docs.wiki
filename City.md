@@ -29,7 +29,7 @@ Unit name of the city, as defined in <code>/def/city.sii</code>.
 <strong><code>float width</code></strong><br>
 <strong><code>float height</code></strong>
 </td><td>
-Self-explanatory.
+Width and height of the area.
 </td></tr>
 
 <tr><td>
