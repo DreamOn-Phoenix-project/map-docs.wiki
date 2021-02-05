@@ -1,6 +1,6 @@
 Quoth the wiki, "Currently unused. It defined object that could be placed on map and be swung by player truck e.g. swing doors."
 
-Crashes the editor.
+Can be placed in the editor, but opening the properties dialog will cause a crash.
 
 Item file: aux.
 
