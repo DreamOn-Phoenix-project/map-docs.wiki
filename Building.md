@@ -15,7 +15,7 @@ See [[kDOP item]].
 
 Flags:
 
-Bit 0: No acc  
+Bit 0: No accessories  
 Bit 1: Water reflection  
 Bit 2: Ignore cut planes  
 Bit 3: No collision  
