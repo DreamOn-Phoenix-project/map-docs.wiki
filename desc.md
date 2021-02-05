@@ -8,7 +8,7 @@ The .desc file of a sector. Note that this is the only file which does not conta
 </thead>
 
 <tr><td>
-<strong><code>u32 sector_desc_version</code></strong>
+<strong><code>u32&nbsp;sector_desc_version</code></strong>
 </td><td>
 Currently 2.
 </td></tr>
