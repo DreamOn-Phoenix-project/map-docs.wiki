@@ -23,6 +23,7 @@ Bit 17: Hide in UI map
 Bit 18: State border (unused)  
 Bit 21: No activation  
 Bit 22: Left hand traffic  
+Bit 23: No detail vegetation  
 Bit 24: Water reflection  
 Bit 25: Ferry entrance  
 Bit 26: Ignore cut planes  
