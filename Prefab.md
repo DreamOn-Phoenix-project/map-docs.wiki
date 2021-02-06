@@ -15,16 +15,16 @@ See [[kDOP item]].
 
 Flags:
 
-Bit 0: Is tunnel    
+Bit 0: Tunnel    
 Bit 1: Custom semaphores    
 Bit 2: No collision    
 Bit 16: No boundary    
 Bit 17: Hide in UI map    
-Bit 18: Is state border  
+Bit 18: State border  
 Bit 21: No activation  
 Bit 22: Left hand traffic  
 Bit 24: Water reflection  
-Bit 25: Is ferry entrance  
+Bit 25: Ferry entrance  
 Bit 26: Ignore cut planes  
 Bit 27: No AI vehicles  
 Bit 29: Low poly vegetation  
