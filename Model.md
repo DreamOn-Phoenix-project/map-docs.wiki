@@ -21,8 +21,10 @@ Bit 1: Water reflection
 Bit 2: Ignore cut planes  
 Bit 3: No model hookups  
 
-Bit 4 and 5: Static LOD  
-0 = Default; 1 = LOD from 50m; 2 = LOD from 100m  
+Bit 4 and 5: LOD  
+0 = Dynamic (default)  
+1 = LOD from 100m  
+2 = LOD from 200m
 
 Bit 12: Detail vegetation  
 Bit 13: No collision  
