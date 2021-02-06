@@ -21,7 +21,7 @@ Bit 1: Water reflection
 Bit 2: Ignore cut planes  
 Bit 3: No model hookups  
 
-Bit 4 and 5: LOD  
+Bits 4 and 5: LOD  
 0 = Dynamic (default)  
 1 = LOD from 100m  
 2 = LOD from 200m
