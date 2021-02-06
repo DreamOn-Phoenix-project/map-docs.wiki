@@ -72,4 +72,10 @@ Apparently, there are models with terrain?
 Color for said terrain as RGBA.
 </td></tr>
 
+<tr><td>
+<strong><code>float terrain_rot</code></strong>
+</td><td>
+UV rotation of terrain textures.
+</td></tr>
+
 </table>
