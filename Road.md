@@ -293,4 +293,76 @@ List of vegetation spheres. See [[Vegetation sphere struct]].
 List of enabled additional parts.
 </td></tr>
 
+<tr><td>
+<strong><code>u32 left_edge_override_count</code></strong><br>
+<strong><code>array_struct left_edge_override</code></strong><br>
+<strong><code>u32 right_edge_override_count</code></strong><br>
+<strong><code>array_struct right_edge_override</code></strong>
+</td><td>
+<p>Places edge models along the specified segments of the road item rather than its entirety. The length of these segments matches the width of the terrain quads.</p>
+<table>
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
+</td></tr>
+
+<tr><td>
+<strong><code>u16 position</code></strong>
+</td><td>
+Index (in forward direction) of the segment where the override begins.
+</td></tr>
+
+<tr><td>
+<strong><code>u16 count</code></strong>
+</td><td>
+Length of the override, in segments.
+</td></tr>
+
+<tr><td>
+<strong><code>token edge</code></strong>
+</td><td>
+The edge model.
+</td></tr>
+
+</table>
+</td></tr>
+
+<tr><td>
+<strong><code>u32 left_variant_override_count</code></strong><br>
+<strong><code>array_struct left_variant_override</code></strong><br>
+<strong><code>u32 right_variant_override_count</code></strong><br>
+<strong><code>array_struct right_variant_override</code></strong>
+</td><td>
+<p>Applies a model variant to the specified segments of the road item rather than its entirety. The length of these segments matches the width of the terrain quads.</p>
+<p>On single carriageways, only the right override applies to the road.</p>
+<table>
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
+</td></tr>
+
+<tr><td>
+<strong><code>u16 position</code></strong>
+</td><td>
+Index (in forward direction) of the segment where the override begins.
+</td></tr>
+
+<tr><td>
+<strong><code>u16 count</code></strong>
+</td><td>
+Length of the override, in segments.
+</td></tr>
+
+<tr><td>
+<strong><code>token variant</code></strong>
+</td><td>
+The variant.
+</td></tr>
+
+</table>
+</td></tr>
+
+
 </table>
