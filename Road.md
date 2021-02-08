@@ -52,7 +52,7 @@ Bit 30: Stretch terrain (deprecated)
 </td><td>
 
 Bit 0: Low poly vegetation  
-Bit 1: Superfine  
+Bit 1: Superfine (legacy system flag)  
 Bit 2: Ignore cut planes  
 Bit 5: Right -> model 1 -> Shift  
 Bit 6: Right -> model 1 -> Shift  
