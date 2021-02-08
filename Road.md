@@ -84,9 +84,8 @@ Unit name of the road.
 <strong><code>token right_tmpl_variant</code></strong><br>
 <strong><code>token left_tmpl_variant</code></strong>
 </td><td>
-Road variant on the right and left side. 
-
-If the template isn't split into two lanes, the left side is ignored.
+<p>Road variant on the right and left side.</p>
+<p>On single carriageways, only the right variant is used and the left side is ignored.</p>
 </td></tr>
 
 <tr><td>
@@ -100,25 +99,19 @@ Edge models.
 
 <tr><td>
 <strong><code>token right_profile</code></strong><br>
-<strong><code>float right_profile_coef</code></strong>
-</td><td>
-Terrain profile and coefficient on the right side.
-</td></tr>
-
-<tr><td>
+<strong><code>float right_profile_coef</code></strong><br>
 <strong><code>token left_profile</code></strong><br>
 <strong><code>float left_profile_coef</code></strong>
 </td><td>
-Terrain profile and coefficient on the left side.
+Terrain profile and coefficient on the right and left side.
 </td></tr>
 
 <tr><td>
 <strong><code>token right_tmpl_look</code></strong><br>
 <strong><code>token left_tmpl_look</code></strong>
 </td><td>
-Road look on the right and left side. 
-
-If the template isn't split into two lanes, the left side is ignored.
+<p>Road look on the right and left side.</p>
+<p>On single carriageways, only the right variant is used and the left side is ignored.</p>
 </td></tr>
 
 <tr><td>
@@ -141,9 +134,8 @@ three models per side.
 <strong><code>s32 right_road_height</code></strong><br>
 <strong><code>s32 left_road_height</code></strong>
 </td><td>
-Road height offsets, multiplied by 100. 
-
-If the road is not split into two lanes, the left offset only affects the left terrain.
+<p>Road height offsets, multiplied by 100.</p>
+<p>For single carriageways, the left offset only affects the left terrain.</p>
 </td></tr>
 
 <tr><td>
@@ -156,12 +148,9 @@ The UIDs of the backward and forward nodes of the road.
 <tr><td>
 <strong><code>float length</code></strong>
 </td><td>
-
-Cached length of the road segment. See [[Polyline item]].
-
-The minimum length of a road is >0.4m for Superfine, 1.25m for High Poly, and 3.75m for normal resolution.
-
-The maximum length of a road is 1000m.
+<p>Cached length of the road segment. See [[Polyline item]].</p>
+<p>The minimum length of a road is >0.4m for Superfine, 1.25m for High Poly, and 3.75m for normal resolution.
+The maximum length of a road is 1000m.</p>
 </td></tr>
 
 </table>
@@ -190,9 +179,8 @@ Not sure.
 <strong><code>s16 right_model_offset</code></strong><br>
 <strong><code>s16 right_model_dist</code></strong>
 </td><td>
-Model name, its offset multiplied by 100 and its distance multiplied by 100.
-
-<strong>Appears twice</strong> because there are two models per side.
+<p>Model name, its offset multiplied by 100 and its distance multiplied by 100.</p>
+<p><strong>Appears twice</strong> because there are two models per side.</p>
 </td></tr>
 
 <tr><td>
@@ -256,9 +244,8 @@ Vegetation density, multiplied by 10.
 <tr><td>
 <strong><code>u8 center_veg_scale</code></strong>
 </td><td>
-Scale of vegetation models.
-
-0 = 80% to 120%; 1 = 60% to 100%; 2 = 50% to 80%; 3 = 100% to 140%.
+<p>Scale of vegetation models.</p>
+<p>0 = 80% to 120%; 1 = 60% to 100%; 2 = 50% to 80%; 3 = 100% to 140%.</p>
 </td></tr>
 
 <tr><td>
