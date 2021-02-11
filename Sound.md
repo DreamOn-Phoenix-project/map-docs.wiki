@@ -20,31 +20,20 @@ Flags: None.
 <tr><td>
 <strong><code>token snd_data</code></strong>
 </td><td>
-Unit name, as defined in <code>/def/world/sound_item_data.sii</code>.
+Unit name of the sound, as defined in <code>/def/world/sound_item_data.sii</code>.
 </td></tr>
 
 <tr><td>
-<strong><code>float min_distance</code></strong>
+<strong><code>token snd_reverb</code></strong>
 </td><td>
-Full intensity radius.
+Reverb type, as defined in <code>/def/world/sound_item_reverb.sii</code>.
 </td></tr>
 
 <tr><td>
-<strong><code>float&nbsp;max_distance</code></strong>
+<strong><code>float area_width</code></strong><br>
+<strong><code>float&nbsp;area_height</code></strong>
 </td><td>
-Activation distance.
-</td></tr>
-
-
-<tr><td>
-<strong><code>u32 sound_flags</code></strong>
-</td><td>
-<p>Previously:<br>
-Bit 0: 3D<br>
-Bit 1: Looped<br> 
-Bit 2: Stream</p>
-
-<p>As of map version 880, these flags are gone and this field does god knows what now. The value is always 0x110.</p>
+Width and height of the area if the item is an ambient area or reverb area.
 </td></tr>
 
 <tr><td>
