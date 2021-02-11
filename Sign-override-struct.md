@@ -60,7 +60,18 @@ The new value of the attribute, with the type specified above.
 
 </table>
 
-For reasons unbeknownst to mankind, line breaks in strings are encoded as `<br>`. As in, the actual string `<br>`, as if it was an HTML file. 
+Sign text can be formatted with a subset of HTML tags. 
+
+The following tags are currently found in the defs, though other supported tags may exist:
+
+<strong><code>&lt;br&gt;</code></strong>
+
+For line breaks.
+
+<strong><code>&lt;sub&gt;</code> and <code>&lt;sup&gt;</code></strong>
+
+Subscript and superscript.<br>
+This tag has the optional attribute `scale` for setting the relative scale of the text, where 1 means no change, values less than 1 are smaller and values greater than 1 are bigger than regular text.
 
 </td></tr>
 
