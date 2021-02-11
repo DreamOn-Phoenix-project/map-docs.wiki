@@ -4,7 +4,7 @@ I'll be using the output of the editor console command `edit_save_text` as a gui
 
 Nothing in this wiki is guaranteed to be 100% accurate; I'm just piecing things together as I go.
 
-Updated for [[map version|Map format version]] 884 (game version 1.39).
+Updated for [[map version|Map format version]] 888 (game version 1.40).
 
 ## [[.mbd|mbd]]
 The root of a map is the [[.mbd|mbd]] file `(mapname).mbd`. It contains various global settings such as the scale of the map.
