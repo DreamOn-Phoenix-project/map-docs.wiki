@@ -60,6 +60,8 @@ The new value of the attribute, with the type specified above.
 
 </table>
 
+For reasons unbeknownst to mankind, line breaks in strings are encoded as `<br>`. As in, the actual string `<br>`, as if it was an HTML file. 
+
 </td></tr>
 
 </table>
