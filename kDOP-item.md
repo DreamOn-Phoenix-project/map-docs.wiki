@@ -8,7 +8,7 @@ Each map item begins with a `kdop_item` with the following fields:
 </thead>
 
 <tr><td>
-<strong><code>u32 item_type</code></strong>
+<strong><code>u32&nbsp;item_type</code></strong>
 </td><td>
 The [[item type ID|Item type IDs]].
 </td></tr>
