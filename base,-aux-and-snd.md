@@ -19,17 +19,17 @@ See [[Header]].
 </td><td>
 <p>Contains the items of the sector.</p>
 
-<p>.base contains the following item types:<br>
+<p><strong>.base</strong> contains the following item types:<br>
 [[Bus Stop]], [[City]], [[Company]], [[Cut Plane]], [[Cutscene]], [[Ferry]], [[Garage]], [[Map Area]], 
 [[Map Overlay]], [[Prefab]], [[Road]], [[Service]], [[Sign]] (if it has a traffic rule), 
 [[Traffic Area]], [[Trajectory]], [[Trigger]].</p>
 
-<p>.aux contains the following item types:<br>
+<p><strong>.aux</strong> contains the following item types:<br>
 [[Animated Model]], [[Bezier Patch]], [[Building]], [[Camera Path]], [[Camera Point]], [[Compound]], [[Curve]], 
 [[Far Model]], [[Hinge]], [[Model]], [[Mover]], [[No Weather Area]],
 [[Sign]] (if it doesn't have a traffic rule), [[Terrain]], [[Walker]].</p>
 
-<p>.snd contains the following item types:<br>
+<p><strong>.snd</strong> contains the following item types:<br>
 [[Sound]]</p>
 
 <p>Each entry starts with a [[kDOP item]] followed by item-specific data.</p>
