@@ -1,7 +1,7 @@
 **[[Map format]]**
 * [[.mbd|mbd]]
 * <details>
-  <summary>[[.base/.aux|base and aux]]</summary>
+  <summary>[[.base/.aux/.snd|base, aux and snd]]</summary>
 
   * [[Animated Model]]
   * [[Bezier Patch]]
