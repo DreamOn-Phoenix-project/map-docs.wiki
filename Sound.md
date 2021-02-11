@@ -12,9 +12,12 @@ Item file: aux
 <tr><td>
 <strong><code>struct kdop_item</code></strong>
 </td><td>
-See [[kDOP item]].
 
-Flags: None.
+See [[kDOP item]].  
+
+Flags:  
+Bits 0-2: Sound type.  
+0 = 3D sound; 1 = Ambient area; 2 = Reverb area.
 </td></tr>
 
 <tr><td>
