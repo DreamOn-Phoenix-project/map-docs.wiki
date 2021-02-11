@@ -1,4 +1,4 @@
-The .base and .aux files contain the items and nodes of a sector. The structure of the two files is identical; the only difference is which item types they contain.
+The .base, .aux and .snd files contain the items and nodes of a sector. The structure of all three files is identical; the only difference is which item types they contain.
 
 <table>
 
@@ -27,7 +27,10 @@ See [[Header]].
 <p>.aux contains the following item types:<br>
 [[Animated Model]], [[Bezier Patch]], [[Building]], [[Camera Path]], [[Camera Point]], [[Compound]], [[Curve]], 
 [[Far Model]], [[Hinge]], [[Model]], [[Mover]], [[No Weather Area]],
-[[Sign]] (if it doesn't have a traffic rule), [[Sound]], [[Terrain]], [[Walker]].</p>
+[[Sign]] (if it doesn't have a traffic rule), [[Terrain]], [[Walker]].</p>
+
+<p>.snd contains the following item types:<br>
+[[Sound]]</p>
 
 <p>Each entry starts with a [[kDOP item]] followed by item-specific data.</p>
 </td></tr>
