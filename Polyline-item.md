@@ -9,7 +9,7 @@ This is important because, to my great annoyance, the rotation of a node and the
 To the best of my knowledge, the length is simply an approximation of the length of the spline.
 
 ## Rotation
-The rotation value of the two nodes of a polyline item are the tangents of the spline. This rotation value can either be set manually using the Free Rotation option, or the game can calculate it automatically. 
+The rotation value of the two nodes of a polyline item are the tangents of the spline. This rotation value can either be set manually using the Free Rotation option, or the game can calculate it automatically:
 
 For a node with only one "neighbor" in either direction, the rotation of both nodes is simply the direction of that segment.
 
