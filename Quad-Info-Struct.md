@@ -59,21 +59,33 @@ Now we get into the actual quad data; one uint per quad.
 
 Data is stored as [nibbles](https://en.wikipedia.org/wiki/Nibble).
 
-Nibble 0: Main material. The value is an index of the material list above.
+**Nibble 0:**  
+Main material. The value is an index of the material list above.
 
-Nibble 1: Blend material. Will be blended on top of the main material. Also an index of the material list.
+**Nibble 1:**  
+Blend material. Will be blended on top of the main material. Also an index of the material list.
 
-Nibble 2: Blend opacity.
+**Nibble 2:**  
+Blend opacity.
 
-Nibble 3: Bottom left color.
+**Nibble 3:**  
+Bottom left color.
 
-Nibble 4: Bottom right color.
+**Nibble 4:**  
+Bottom right color.
 
-Nibble 5: Top left color.
+**Nibble 5:**  
+Top left color.
 
-Nibble 6: Top right color.
+**Nibble 6:**  
+Top right color.
 
-Nibble 7: Vegetation type override. Normal = 0; No detail vegetation = 1; No vegetation = 2.
+**Nibble 7:**  
+Vegetation type override. This nibble is split once again into two values:
+Bit 0: No detail vegetation (bool)
+Bit 1-3: Vegetation type.
+Normal = 0; No vegetation = 1; Low poly vegetation = 2; High poly vegetation = 3.
+
 </td></tr>
 
 <tr><td colspan="2"><hr></td></tr>
