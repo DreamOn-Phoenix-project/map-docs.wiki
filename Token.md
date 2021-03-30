@@ -1,4 +1,4 @@
-A token is an 8-byte type which holds a string of up to 12 characters from a limited charset. 
+A token is an 8-byte type which compresses a string of up to 12 characters from a limited charset into 8 bytes.
 
 Available characters are `\0`; 0-9; a-z; and _.
 
