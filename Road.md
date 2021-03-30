@@ -1,4 +1,5 @@
-Structure of a road item. The item has a base part and a data part.
+Item ID: 0x03 (3)  
+The item has a base part and a data part.
 
 ## Base part
 <table>
