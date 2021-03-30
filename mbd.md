@@ -1,5 +1,6 @@
 The .mbd file ("map binary data") is the root of a [[map|Map Format]] and contains the following:
 
+## Structure
 
 <table>
 
