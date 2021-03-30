@@ -1,5 +1,7 @@
 The .base, .aux and .snd files contain the items and nodes of a sector. The structure of all three files is identical; the only difference is which item types they contain.
 
+## Structure
+
 <table>
 
 <thead>
