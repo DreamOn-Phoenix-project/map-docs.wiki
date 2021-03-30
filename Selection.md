@@ -4,6 +4,8 @@ It is used in the game for creating [random events](https://modding.scssoft.com/
 
 There is no text output for this format that I'm aware of, so I'm just going to make up some identifiers.
 
+## Structure
+
 <table>
 
 <thead>
