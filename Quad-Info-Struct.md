@@ -93,7 +93,7 @@ Normal = 0; No vegetation = 1; Low poly vegetation = 2; High poly vegetation = 3
 <tr><td>
 <strong><code>u32 offset_count</code></strong>
 </td><td>
-Amount of terrain vertex offsets created by the vertex tool.
+Amount of terrain vertex offsets.
 </td></tr>
 
 <tr><td colspan="2">
