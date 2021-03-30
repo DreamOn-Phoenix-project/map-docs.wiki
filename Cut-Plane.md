@@ -1,4 +1,5 @@
-Item file: base.
+Item ID: 0x08 (8)  
+Item file: base
 
 ## Structure
 <table>
