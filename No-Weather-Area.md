@@ -1,4 +1,5 @@
-Item file: aux.
+Item ID: 0x0B (11)  
+Item file: aux
 
 ## Structure
 <table>
