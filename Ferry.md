@@ -1,6 +1,7 @@
 A ferry port activator.
 
-Item file: base.
+Item ID: 0x13 (19)  
+Item file: base
 
 ## Structure
 <table>
