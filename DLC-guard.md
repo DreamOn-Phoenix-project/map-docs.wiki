@@ -11,6 +11,8 @@ Current DLC guard values:
 * 8 = Baltic and Scandinavia
 * 9 = Black Sea
 * 10 = Black Sea and East
+* 11 = Iberia
+* 12 = Iberia and France
 
 ## In ATS
 * 1 = Nevada
