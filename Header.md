@@ -1,5 +1,7 @@
 The header of [[.mbd|mbd]], [[.base|base, aux and snd]], [[.aux|base, aux and snd]], [[.snd|base, aux and snd]] and [[.data|data]] files contains the following:
 
+## Structure
+
 <table>
 
 <thead>
