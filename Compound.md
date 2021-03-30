@@ -4,6 +4,9 @@ The editor only allows items of the same group to be compounded. I haven't teste
 
 It's important to note that the nodes of the compounded items are also contained within this compound item rather than the regular node array at the end of the aux file.
 
+Item ID: 0x28 (40)
+Item file: aux
+
 ## Structure
 <table>
 
