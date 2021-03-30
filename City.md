@@ -1,3 +1,4 @@
+Item ID: 0x0C (12)  
 Item file: base
 
 ## Structure
