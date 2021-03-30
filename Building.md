@@ -1,3 +1,4 @@
+Item ID: 0x02 (2)  
 Item file: aux
 
 ## Structure
