@@ -1,6 +1,7 @@
 Standlone terrain segment.
 
-Item file: aux.
+Item ID: 0x01 (1)  
+Item file: aux
 
 ## Structure
 <table>
