@@ -1,3 +1,4 @@
+Item ID: 0x24 (36)  
 Item file: base if the sign has a traffic rule associated with it; aux otherwise.
 
 ## Structure
