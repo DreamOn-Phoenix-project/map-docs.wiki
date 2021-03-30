@@ -24,6 +24,6 @@ There are two types I should explain:
 
 The regular string type in this format is a Pascal string where the length prefix is a uint64.
 
-A [[token]] is an 8-byte string-ish type of up to 12 characters from a limited charset. (If you've got a better description for this thing, let me know.) It's used as an identifier throughout the engine.
+A [[token]] is an 8-byte type which contains a string of up to 12 characters from a limited charset. It's used as an identifier throughout the engine.
 
 Everything else should be self-explanatory.
