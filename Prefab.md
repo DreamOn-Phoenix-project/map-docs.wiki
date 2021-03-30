@@ -1,3 +1,4 @@
+Item ID: 0x04 (4)  
 The item has a base part and a data part.
 
 ## Base part
