@@ -2,7 +2,8 @@ Quoth the wiki, "Currently unused. It defined object that could be placed on map
 
 In the editor, this item can be selected and placed, but trying to open the properties dialog will cause it to crash.
 
-Item file: aux.
+Item ID: 0x0D (13)  
+Item file: aux
 
 ## Structure
 
