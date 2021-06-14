@@ -11,3 +11,4 @@ TODO: Check older versions.
 |880|1.38|
 |884|1.39|
 |888|1.40|
+|889|1.41 beta|
