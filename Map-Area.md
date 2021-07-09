@@ -20,7 +20,9 @@ Flags:
 
 Bit 0:  Draw over.  
 Bit 1:  Draw outline.  
-Bit 3:  Type of map area. Visual (0) for color tiles in the minimap. Navigation (1) for marking entarnce of bir rest areas etc.  
+Bit 3:  Type of map area.  
+0 - Visual for color tiles in the minimap;  
+1 - Navigation for marking entarnce of bir rest areas etc.  
 
 Byte 1: [[DLC guard]]
 </td>
