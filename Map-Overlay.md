@@ -1,0 +1,59 @@
+Item ID: 0x12 (18)  
+Item file: base
+
+## Structure
+<table>
+
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
+
+<tr>
+<td>
+<strong><code>struct kdop_item</code></strong>
+</td>
+<td>
+See [[kDOP item]].
+
+Flags:
+
+Bit 0:  Hide for zoom level 0.  
+Bit 1:  Hide for zoom level 1.  
+Bit 2:  Hide for zoom level 2.  
+Bit 3:  Hide for zoom level 3.  
+Bit 4:  Hide for zoom level 4.  
+Bit 5:  Hide for zoom level 5.  
+Bit 6:  Hide for zoom level 6.  
+Bit 7:  Hide for zoom level 7.  
+
+Byte 1: [[DLC guard]]  
+
+Byte 2: The type of a map overlay.  
+0 - item will display an image specified in Look;  
+1 - item will display a rest area symbol;  
+2 - item will display the name of a city like a City item;  
+4 - item will display user text
+</td>
+</tr>
+
+<tr>
+<td>
+<strong><code>token look_name</code></strong><br>
+</td>
+<td>
+<p>Road/City name (symbol).</p>
+</td>
+</tr>
+
+
+<tr>
+<td>
+<strong><code>u64 node_uid</code></strong>
+</td>
+<td>
+The UID of the node of this item.
+</td>
+</tr>
+
+</table>
