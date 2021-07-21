@@ -168,7 +168,7 @@ The maximum length of a road is 1000m.</p>
 <tr><td>
 <strong><code>token overlay_scheme</code></strong>
 </td><td>
-Not sure.
+Road overlay.
 </td></tr>
 
 <tr><td colspan="2">
