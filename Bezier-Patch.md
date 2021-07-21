@@ -54,9 +54,9 @@ The seed used for placing vegetation.
 </td></tr>
 
 <tr><td>
-<strong><code>struct vegetation</code></strong>
+<strong><code>struct vegetation</code> x3</strong>
 </td><td>
-Vegetation, see [[Vegetation struct]]. <strong>Repeated three times.</strong>
+Vegetation, see [[Vegetation struct]].
 </td></tr>
 
 <tr><td>
