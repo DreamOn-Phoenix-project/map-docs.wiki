@@ -27,7 +27,7 @@ See [[Header]].
 [[Traffic Area]], [[Trajectory]], [[Trigger]].</p>
 
 <p><strong>.aux</strong> contains the following item types:<br>
-[[Animated Model]], [[Bezier Patch]], [[Building]], [[Camera Path]], [[Camera Point]], [[Compound]], [[Curve]], 
+[[Animated Model]], [[Bezier Patch]], [[Buildings]], [[Camera Path]], [[Camera Point]], [[Compound]], [[Curve]], 
 [[Far Model]], [[Hinge]], [[Model]], [[Mover]], [[No Weather Area]],
 [[Sign]] (if it doesn't have a traffic rule), [[Terrain]], [[Walker]].</p>
 
