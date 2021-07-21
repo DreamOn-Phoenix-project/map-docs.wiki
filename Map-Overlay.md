@@ -19,7 +19,7 @@ See [[kDOP item]].
 Flags:
 
 Bit 0:  Hide for zoom level 0  
-Bit 1:  Hide for zoom level 1 
+Bit 1:  Hide for zoom level 1  
 Bit 2:  Hide for zoom level 2  
 Bit 3:  Hide for zoom level 3  
 Bit 4:  Hide for zoom level 4  
