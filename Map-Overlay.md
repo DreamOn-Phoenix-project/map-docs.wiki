@@ -18,22 +18,22 @@ See [[kDOP item]].
 
 Flags:
 
-Bit 0:  Hide for zoom level 0.  
-Bit 1:  Hide for zoom level 1.  
-Bit 2:  Hide for zoom level 2.  
-Bit 3:  Hide for zoom level 3.  
-Bit 4:  Hide for zoom level 4.  
-Bit 5:  Hide for zoom level 5.  
-Bit 6:  Hide for zoom level 6.  
-Bit 7:  Hide for zoom level 7.  
+Bit 0:  Hide for zoom level 0  
+Bit 1:  Hide for zoom level 1 
+Bit 2:  Hide for zoom level 2  
+Bit 3:  Hide for zoom level 3  
+Bit 4:  Hide for zoom level 4  
+Bit 5:  Hide for zoom level 5  
+Bit 6:  Hide for zoom level 6  
+Bit 7:  Hide for zoom level 7  
 
 Byte 1: [[DLC guard]]  
 
-Byte 2: The type of a map overlay.  
-0 - item will display an image specified in Look;  
-1 - item will display a rest area symbol;  
-2 - item will display the name of a city like a City item;  
-4 - item will display user text
+Byte 2: Overlay type.
+0 - Road name: item will display an image;  
+1 - Parking: item will display a rest area symbol;  
+2 - City name: item will display the name of a city like a City item;  
+4 - User text: item will display user text
 </td>
 </tr>
 
@@ -42,7 +42,7 @@ Byte 2: The type of a map overlay.
 <strong><code>token look_name</code></strong><br>
 </td>
 <td>
-<p>Road/City name (symbol).</p>
+<p>The road name image / city name to use.</p>
 </td>
 </tr>
 
