@@ -44,7 +44,7 @@ Bit 0: Is red node
 Bit 1: Is country border  
 Bit 2: Free rotation  
 Byte 1: Forward country ID  
-Byte 2: Backward country ID
+Byte 2: Backward country ID  
 Bit 26: Locked
 
 Country IDs can be found in <code>/def/country</code>.
