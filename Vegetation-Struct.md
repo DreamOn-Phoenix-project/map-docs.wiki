@@ -1,3 +1,5 @@
+Parameters for procedurally placed generation. In some items, not all fields are present.
+
 ## Structure
 
 <table>
