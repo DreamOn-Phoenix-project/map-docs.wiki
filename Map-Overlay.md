@@ -29,7 +29,7 @@ Bit 7:  Hide for zoom level 7
 
 Byte 1: [[DLC guard]]  
 
-Byte 2: Overlay type.
+Byte 2: Overlay type.  
 0 - Road name: item will display an image;  
 1 - Parking: item will display a rest area symbol;  
 2 - City name: item will display the name of a city like a City item;  
@@ -42,7 +42,7 @@ Byte 2: Overlay type.
 <strong><code>token look_name</code></strong><br>
 </td>
 <td>
-<p>The road name image / city name to use.</p>
+The road name image / city name to use.
 </td>
 </tr>
 
