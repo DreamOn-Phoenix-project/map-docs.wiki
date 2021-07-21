@@ -5,7 +5,7 @@
 
   * [[Animated Model]]
   * [[Bezier Patch]]
-  * [[Building]]
+  * [[Buildings]]
   * [[Bus Stop]]
   * [[Camera Path]]
   * [[Camera Point]]
