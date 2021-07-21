@@ -24,4 +24,10 @@ Flags: none.
 List of tags.
 </td></tr>
 
+<tr><td>
+<strong><code>u64 node_uid</code></strong>
+</td><td>
+UID of the node of this item.
+</td></tr>
+
 </table>
