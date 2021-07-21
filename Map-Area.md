@@ -18,8 +18,8 @@ See [[kDOP item]].
 
 Flags:
 
-Bit 0:  Draw over.  
-Bit 1:  Draw outline.  
+Bit 0:  Draw over  
+Bit 1:  Draw outline  
 Bit 3:  Type of map area:  
 0 - Visual for color tiles in the minimap;  
 1 - Navigation for marking entrance of bir rest areas etc.  
