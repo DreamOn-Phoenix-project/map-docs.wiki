@@ -42,6 +42,7 @@ Unit name of the curve model, as defined in <code>/def/world/curve_model.sii</co
 <strong><code>array_u64 node_uids</code></strong>
 </td><td>
 UIDs of 
+
 * the backward node
 * the forward node
 * and 0 two times. No idea what that's about.
