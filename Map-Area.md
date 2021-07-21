@@ -34,7 +34,7 @@ Byte 1: [[DLC guard]]
 <strong><code>array_u64 node_uids</code></strong>
 </td>
 <td>
-<p>Polygon points.</p>
+<p>UIDs of the nodes of the polygon.</p>
 </td>
 </tr>
 
@@ -44,7 +44,7 @@ Byte 1: [[DLC guard]]
 <strong><code>u32 color</code></strong>
 </td>
 <td>
-Color of highlited area in GPS navigation and map.  
+Color of highlighted area in GPS navigation and map.  
 
 0 - Road; 1 - Light; 2 - Dark; 3 - Green.
 </td>
