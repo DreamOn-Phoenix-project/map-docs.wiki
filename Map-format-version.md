@@ -10,3 +10,4 @@ The map version for recent versions of the games.
 |884|1.39|
 |888|1.40|
 |889|1.41 & 1.42|
+|891|1.43 beta|
