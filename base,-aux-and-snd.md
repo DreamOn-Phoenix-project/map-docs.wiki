@@ -44,4 +44,11 @@ See [[Header]].
 Contains the [[nodes|Node]] of the items in this file.
 </td></tr>
 
+<tr><td>
+<strong><code>u32 vis_area_child_count</code></strong><br>
+<strong><code>array_u64 uids</code></strong>
+</td><td>
+todo
+</td></tr>
+
 </table>
