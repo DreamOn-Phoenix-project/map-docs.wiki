@@ -32,3 +32,4 @@ The map format uses the following item IDs:
 * [[Curve]] = 0x2C (44)
 * [[Camera Path]] = 0x2D (45)
 * [[Cutscene]] = 0x2E (46)
+* [[Hookup]] = 0x2F (47)
