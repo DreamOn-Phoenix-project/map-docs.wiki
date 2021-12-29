@@ -92,7 +92,7 @@ Custom terrain color as RGBA. Default is #FFFFFF.
 </td></tr>
 
 <tr><td>
-<strong><code>float terrain_rotation</code></strong>
+<strong><code>float terrain_rot</code></strong>
 </td><td>
 UV rotation of terrain textures.
 </td></tr>
