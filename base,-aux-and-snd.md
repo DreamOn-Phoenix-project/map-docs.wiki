@@ -28,7 +28,7 @@ See [[Header]].
 
 <p><strong>.aux</strong> contains the following item types:<br>
 [[Animated Model]], [[Bezier Patch]], [[Buildings]], [[Camera Path]], [[Camera Point]], [[Compound]], [[Curve]], 
-[[Far Model]], [[Hinge]], [[Model]], [[Mover]], [[No Weather Area]],
+[[Far Model]], [[Hinge]], [[Hookup]], [[Model]], [[Mover]], [[No Weather Area]],
 [[Sign]] (if it doesn't have a traffic rule), [[Terrain]], [[Walker]].</p>
 
 <p><strong>.snd</strong> contains the following item types:<br>
