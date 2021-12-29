@@ -19,6 +19,7 @@
   * [[Ferry]]
   * [[Garage]]
   * [[Hinge]]
+  * [[Hookup]]
   * [[Map Area]]
   * [[Map Overlay]]
   * [[Model]]
