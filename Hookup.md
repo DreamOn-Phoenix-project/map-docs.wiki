@@ -1,5 +1,5 @@
 Item ID: 0x2F (47)  
-Item file: snd
+Item file: aux
 
 ## Structure
 
