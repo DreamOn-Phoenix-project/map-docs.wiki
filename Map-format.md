@@ -20,10 +20,8 @@ Each sector has a size of 4000×4000 units (1 unit = 1 meter) and consists of fo
 * the [[.desc|desc]] file, which contains data about the sector itself.
 
 ## Data types
-There are two types I should explain:
+The regular string type in this format is a Pascal string with a uint64 length prefix.
 
-The regular string type in this format is a Pascal string where the length prefix is a uint64.
+A [[token]] is an 8-byte type which contains a string of up to 12 characters from a limited charset. It's used as an identifier throughout the Prism engine.
 
-A [[token]] is an 8-byte type which contains a string of up to 12 characters from a limited charset. It's used as an identifier throughout the engine.
-
-Everything else should be self-explanatory.
+The other data types in this format should be self-explanatory.
