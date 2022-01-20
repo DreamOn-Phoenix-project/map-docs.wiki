@@ -19,7 +19,7 @@ Currently 2.
 <strong><code>fixed2 min_boundary</code></strong><br>
 <strong><code>fixed2 max_boundary</code></strong><br>
 </td><td>
-Not sure what these are for. Has something to do with items sticking out the edges of the sector bounds, I think.<br>
+Not sure what these are meant to be. Has something to do with items sticking out the edges of the sector bounds, I think.<br>
 Default values are (0,0) and (4000,4000).
 </td></tr>
 
