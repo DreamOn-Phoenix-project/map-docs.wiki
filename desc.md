@@ -26,7 +26,7 @@ Default values are (0,0) and (4000,4000).
 <tr><td>
 <strong><code>u32 flags</code></strong>
 </td><td>
-Sectors have flags apparently, but I've never come across one.
+Sectors have flags apparently, but I don't know what they are.
 </td></tr>
 
 <tr><td>
