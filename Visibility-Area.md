@@ -17,7 +17,7 @@ Item file: base
 See [[kDOP item]].  
 
 Flags:  
-todo
+Bit 1-2: Area behavior. 0 = show hidden objects; 1 = hide objects; 2 = show objects
 </td></tr>
 
 <tr><td>
