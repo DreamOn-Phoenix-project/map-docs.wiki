@@ -7,7 +7,7 @@ Nothing in this wiki is guaranteed to be 100% accurate; I'm just piecing things 
 Updated for [[map version|Map format version]] 889 (game version 1.41).
 
 ## [[.mbd|mbd]]
-The root of a map is the [[.mbd|mbd]] file `(mapname).mbd`. It contains various global settings such as the scale of the map.
+The root of a map is the [[.mbd|mbd]] file `(mapname).mbd`. It defines various global settings such as the scale of the map.
 
 ## Sectors
 The content of a map is divided into individual sectors stored in a subfolder with the same name as the map.
