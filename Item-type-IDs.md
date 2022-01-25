@@ -33,4 +33,4 @@ The map format uses the following item IDs:
 * [[Camera Path]] = 0x2D (45)
 * [[Cutscene]] = 0x2E (46)
 * [[Hookup]] = 0x2F (47)
-* [[Visibility Area]] == 0x30 (48)
+* [[Visibility Area]] = 0x30 (48)
