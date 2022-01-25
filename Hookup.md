@@ -17,7 +17,10 @@ Item file: aux
 See [[kDOP item]].  
 
 Flags:  
-todo
+1: Water reflection  
+2: Ignore cut planes
+3: No shadows
+4: No mirror reflections
 </td></tr>
 
 <tr><td>
