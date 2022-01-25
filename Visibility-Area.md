@@ -30,7 +30,7 @@ UID of the node of the item.
 <strong><code>float width</code><br>
 <code>float height</code></strong>
 </td><td>
-Width and height of the area.
+Width and height of the area, divided by 2.
 </td></tr>
 
 <tr><td>
