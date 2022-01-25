@@ -1,4 +1,4 @@
-Each map item begins with a `kdop_item` defining its type, UID, bounding box, as well as holding various flags.
+Each map item begins with a `kdop_item` defining its type, UID, and bounding box, as well as holding various flags.
 
 <table>
 
