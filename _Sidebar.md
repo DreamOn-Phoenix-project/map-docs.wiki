@@ -34,6 +34,7 @@
   * [[Traffic Area]]
   * [[Trajectory]]
   * [[Trigger]]
+  * [[Visibility Area]]
   * [[Walker]]
 </details>
 
