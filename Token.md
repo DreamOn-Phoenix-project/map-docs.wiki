@@ -1,4 +1,4 @@
-A token is an 8-byte type which compresses a string of up to 12 characters from a limited charset into 8 bytes.
+A token compresses a string of up to 12 characters from a limited charset into 8 bytes. It is used throughout the Prism engine, e.g. as identifier for units or model variants.
 
 Available characters are `\0`; 0-9; a-z; and _.
 
