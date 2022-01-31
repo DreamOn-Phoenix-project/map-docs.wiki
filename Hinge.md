@@ -1,4 +1,4 @@
-Quoth the wiki, "Currently unused. It defined object that could be placed on map and be swung by player truck e.g. swing doors."
+According to [SCS' wiki](https://modding.scssoft.com/wiki/Documentation/Engine/Game_data#World_definitions), "Currently unused. It defined object that could be placed on map and be swung by player truck e.g. swing doors."
 
 In the editor, this item can be selected and placed, but trying to open the properties dialog will cause it to crash.
 
