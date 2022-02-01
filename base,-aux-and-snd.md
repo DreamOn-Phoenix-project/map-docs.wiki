@@ -48,7 +48,7 @@ Contains the [[nodes|Node]] of the items in this file.
 <strong><code>u32 vis_area_child_count</code></strong><br>
 <strong><code>array_u64 uids</code></strong>
 </td><td>
-todo
+No idea what this is. Appears to be unused.
 </td></tr>
 
 </table>
