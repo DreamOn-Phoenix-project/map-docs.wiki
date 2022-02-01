@@ -225,6 +225,12 @@ Center mat color as RGBA.
 </td></tr>
 
 <tr><td>
+<strong><code>u16 center_material_rot</code></strong>
+</td><td>
+UV rotation of the material texture.
+</td></tr>
+
+<tr><td>
 <strong><code>u32 rnd_seed</code></strong>
 </td><td>
 The seed used for placing vegetation.
