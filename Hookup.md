@@ -26,7 +26,7 @@ Flags:
 <tr><td>
 <strong><code>string hookup_name</code></strong>
 </td><td>
-todo, as defined in <code>/def/todo</code>.
+Name of the model type to spawn. Not sure where these are defined.
 </td></tr>
 
 <tr><td>
