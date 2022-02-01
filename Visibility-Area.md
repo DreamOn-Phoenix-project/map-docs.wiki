@@ -34,7 +34,8 @@ Width and height of the area, divided by 2.
 </td></tr>
 
 <tr><td>
-<strong><code>u32 children_count</code></strong>
+<strong><code>u32 children_count</code><br>
+<code>u64 child_uid</code> (repeated)</strong>
 </td><td>
 TODO
 </td></tr>
