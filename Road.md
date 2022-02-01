@@ -193,7 +193,7 @@ Terrain size multiplied by 10. Maximum size is 6500.
 <tr><td>
 <strong><code>array_struct right_vegetation</code></strong>
 </td><td>
-Vegetation settings, see [[Vegetation struct]]. Contains three items.
+Vegetation settings, see [[Vegetation struct]]. <strong>Repeated three times.</strong>
 </td></tr>
 
 <tr><td>
