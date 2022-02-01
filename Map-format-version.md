@@ -1,4 +1,4 @@
-The map version for recent versions of the games.
+The map format version for recent versions of the games.
 
 |Map version|Game version|
 |---|---|
