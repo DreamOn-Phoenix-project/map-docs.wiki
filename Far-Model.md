@@ -1,0 +1,80 @@
+Item ID: 0x2B (43)  
+Item file: aux
+
+## Structure
+<table>
+
+<thead>
+<th>Field(s)</th>
+<th>Description</th>
+</thead>
+
+<tr>
+<td>
+<strong><code>struct kdop_item</code></strong>
+</td>
+<td>
+See [[kDOP item]].
+
+Flags:
+
+0: Water reflection 
+</td>
+</tr>
+
+<tr>
+<td>
+<strong><code>float width</code><br>
+<code>float height</code></strong>
+</td>
+<td>
+<p>Width and height of the area in which the models will be visible.</p>
+</td>
+</tr>
+
+<tr>
+<td>
+<strong><code>u32 model_count</code></strong>
+</td>
+<td>
+Amount of models (max. 4).
+</td>
+</tr>
+
+<tr><td colspan="2">
+<strong>Repeated for each:</strong>
+</td></tr>
+
+<tr>
+<td>
+<strong><code>token model</code></strong>
+</td>
+<td>
+Unit name of the model, as defined in <code>/def/world/far_model.sii</code>.
+</td>
+</tr>
+
+<tr>
+<td>
+<strong><code>float3 scale</code></strong>
+</td>
+<td>
+Scale of the model.
+</td>
+</tr>
+
+<tr><td colspan="2">
+<strong>End of repeated section</strong>
+</td></tr>
+
+<tr>
+<td>
+<strong><code>u32 node_count</code><br>
+<code>array_u64 node_uids</code></strong>
+</td>
+<td>
+UIDs of the nodes of the item. The first entry is the node of this Far Model item itself, the others are the model nodes.
+</td>
+</tr>
+
+</table>
