@@ -19,6 +19,7 @@ Flags:
 Bit 0: Tunnel    
 Bit 1: Custom semaphores    
 Bit 2: No collision    
+Bit 5: Secret  
 Bit 16: No boundary    
 Bit 17: Hide in UI map    
 Bit 18: State border (unused)  
