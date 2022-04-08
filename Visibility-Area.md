@@ -20,9 +20,9 @@ See [[kDOP item]].
 
 Flags:  
 Bit 0-1: Area behavior.  
-&nbsp;&nbsp;0 = "Show hidden objects" (ignore cut planes of child objects when within area)  
-&nbsp;&nbsp;1 = "Hide objects" (don't render child objects when within area)  
-&nbsp;&nbsp;2 = "Show objects" (only render child objects when within area)  
+&nbsp;&nbsp;0 = "Show hidden objects" (ignores cut planes for child objects)  
+&nbsp;&nbsp;1 = "Hide objects" (child objects are invisible inside the area)  
+&nbsp;&nbsp;2 = "Show objects" (child items are only visible inside the area)  
 </td></tr>
 
 <tr><td>
