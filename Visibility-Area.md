@@ -1,4 +1,4 @@
-Defines a rectangular area which changes rendering behavior for specified items if the camera is within it.
+Defines a rectangular area where, if the camera is inside it, child items are rendered differently.
 
 Item ID: 0x30 (48)  
 Item file: base
