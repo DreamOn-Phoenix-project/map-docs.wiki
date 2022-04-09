@@ -33,6 +33,7 @@ Bit 12: Right -> vegetation collision
 Bit 13: Left -> vegetation collision  
 Bit 14: Water reflection  
 Bit 15: Left hand traffic  
+Bit 16: Secret road  
 Bit 17: Right -> railings -> Invert railing  
 Bit 18: Left -> railings -> Invert railing  
 Bit 19: Is city road (legacy system flag)  
@@ -45,7 +46,7 @@ Bit 26: No collision
 Bit 27: No boundary  
 Bit 28: Right -> No detail vegetation  
 Bit 29: Left -> No detail vegetation  
-Bit 30: Stretch terrain (deprecated)  
+Bit 30: Stretch terrain (obsolete)  
 </td></tr>
 
 <tr><td>
