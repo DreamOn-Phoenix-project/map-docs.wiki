@@ -30,3 +30,7 @@ Current DLC guard values:
 * 13 = Colorado
 * 14 = Colorado and New Mexico
 * 15 = Colorado and Utah
+* 16 = Wyoming
+* 17 = Colorado and Wyoming
+* 18 = Idaho and Wyoming
+* 19 = Utah and Wyoming
