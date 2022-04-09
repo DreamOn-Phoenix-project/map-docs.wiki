@@ -19,15 +19,15 @@ Flags:
 
 Bits 0 and 1: Left -> terrain noise   
 Bits 2 and 3: Right -> terrain noise    
-0 = 100%; 1 = 50%; 2 = 0%.
+&nbsp;&nbsp;&nbsp;&nbsp;0 = 100%; 1 = 50%; 2 = 0%.
 
 Bits 4 and 5: Left -> terrain transition  
 Bits 6 and 7: Right -> terrain transition  
-0 = 16; 1 = 8; 2 = 4; 3 = 32.
+&nbsp;&nbsp;&nbsp;&nbsp;0 = 16; 1 = 8; 2 = 4; 3 = 32.
 
 Bits 8 and 9: Left -> sidewalk size  
 Bits 10 and 11: Right -> sidewalk size  
-This is for the legacy system. 0 = 8m; 1 = 4m; 2 = 2m; 3 = 0m.
+&nbsp;&nbsp;&nbsp;&nbsp;This is for the legacy system. 0 = 8m; 1 = 4m; 2 = 2m; 3 = 0m.
 
 Bit 12: Right -> vegetation collision  
 Bit 13: Left -> vegetation collision  
