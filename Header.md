@@ -1,4 +1,4 @@
-The header of [[.mbd|mbd]], [[.base|base, aux and snd]], [[.aux|base, aux and snd]], [[.snd|base, aux and snd]], [[.data|data]] and [[.layer|layer]] files contains the following:
+The header of [[.mbd|mbd]], [[.base|base, aux and snd]], [[.aux|base, aux and snd]], [[.snd|base, aux and snd]], [[.data|data]], [[.layer|layer]] and [[.sbd|Selection]] files contains the following:
 
 ## Structure
 
