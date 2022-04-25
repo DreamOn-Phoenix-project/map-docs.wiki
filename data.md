@@ -16,7 +16,7 @@ See [[Header]].
 
 <tr><td>
 <strong><code>u64 uid</code></strong><br>
-<strong><code>struct payload</code></strong>
+<strong><code>struct&nbsp;payload</code></strong>
 </td><td>
 <p>The UID of the referenced map item followed by its .data payload. See [[Road#Data part]] and [[Prefab#Data part]] for details.</p>
 <p>This is repeated until <code>uid</code> is the EOF marker <code>0xFFFFFFFFFFFFFFFFF</code>.</p>
