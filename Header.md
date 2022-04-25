@@ -1,4 +1,4 @@
-The header of [[.mbd|mbd]], [[.base|base, aux and snd]], [[.aux|base, aux and snd]], [[.snd|base, aux and snd]] and [[.data|data]] files contains the following:
+The header of [[.mbd|mbd]], [[.base|base, aux and snd]], [[.aux|base, aux and snd]], [[.snd|base, aux and snd]], [[.data|data]] and [[.layer|layer]] files contains the following:
 
 ## Structure
 
@@ -12,7 +12,7 @@ The header of [[.mbd|mbd]], [[.base|base, aux and snd]], [[.aux|base, aux and sn
 <tr><td>
 <strong><code>u32 core_map_version</code></strong>
 </td><td>
-The [[map format version]]. The current version as of 1.43 is 891.
+The [[map format version]]. The current version as of 1.44 is 893.
 </td></tr>
 
 <tr><td>
