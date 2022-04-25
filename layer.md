@@ -1,4 +1,6 @@
-The .layer file stores the associated editor layer of map items.
+The .layer file stores the associated editor layer of map items.^
+
+Note that `edit_save_text` outputs the binary version of this file as well.
 
 # Structure
 The file begins with the usual [[header|Header]]. 
