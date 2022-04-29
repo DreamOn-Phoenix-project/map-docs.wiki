@@ -30,10 +30,10 @@ Bit 7:  Hide for zoom level 7
 Byte 1: [[DLC guard]]  
 
 Byte 2: Overlay type.  
-0 - Road name: item will display an image;  
-1 - Parking: item will display a rest area symbol;  
-2 - City name: item will display the name of a city like a City item;  
-4 - User text: item will display user text
+&nbsp;&nbsp;&nbsp;&nbsp;0 - Road name: item will display an image;  
+&nbsp;&nbsp;&nbsp;&nbsp;1 - Parking: item will display a rest area symbol;  
+&nbsp;&nbsp;&nbsp;&nbsp;2 - City name: item will display the name of a city like a City item;  
+&nbsp;&nbsp;&nbsp;&nbsp;4 - User text: item will display user text
 
 Bit 19: Secret overlay
 </td>
