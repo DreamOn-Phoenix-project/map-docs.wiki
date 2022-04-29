@@ -18,14 +18,7 @@ See [[kDOP item]].
 
 Flags:
 
-Bit 0:  Hide for zoom level 0  
-Bit 1:  Hide for zoom level 1  
-Bit 2:  Hide for zoom level 2  
-Bit 3:  Hide for zoom level 3  
-Bit 4:  Hide for zoom level 4  
-Bit 5:  Hide for zoom level 5  
-Bit 6:  Hide for zoom level 6  
-Bit 7:  Hide for zoom level 7  
+Bit 0-7:  Hide for zoom level 0-7 respectively
 
 Byte 1: [[DLC guard]]  
 
