@@ -22,7 +22,7 @@ Bit 0:  Draw over
 Bit 1:  Draw outline  
 Bit 3:  Type of map area:  
 0 - Visual for color tiles in the minimap;  
-1 - Navigation for marking entrance of bir rest areas etc.  
+1 - Navigation for marking entrance of big rest areas etc.  
 
 Byte 1: [[DLC guard]]
 </td>
@@ -44,7 +44,7 @@ Byte 1: [[DLC guard]]
 <strong><code>u32 color</code></strong>
 </td>
 <td>
-Color of highlighted area in GPS navigation and map.  
+Color of highlighted area in GPS navigation and UI map.  
 
 0 - Road; 1 - Light; 2 - Dark; 3 - Green.
 </td>
