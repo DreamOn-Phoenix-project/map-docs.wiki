@@ -17,10 +17,12 @@ Item file: aux
 See [[kDOP item]].  
 
 Flags:  
-0: Water reflection  
-1: Ignore cut planes  
-2: No shadows  
-3: No mirror reflections  
+Bit 0: Water reflection  
+Bit 1: Ignore cut planes  
+Bit 2: No shadows  
+Bit 3: No mirror reflections  
+Bit 4: Low poly only  
+Bit 5: No physics
 </td></tr>
 
 <tr><td>
