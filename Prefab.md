@@ -85,7 +85,7 @@ Links to a [[Ferry]] item if the prefab is a ferry.
 </td></tr>
 
 <tr><td>
-<strong><code>s16 origin_idx</code></strong>
+<strong><code>u16 origin_idx</code></strong>
 </td><td>
 Defines which node is the origin (=red) node.
 
