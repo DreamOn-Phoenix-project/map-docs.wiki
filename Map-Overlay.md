@@ -34,6 +34,8 @@ Byte 2: Overlay type.
 1 - Parking: item will display a rest area symbol;  
 2 - City name: item will display the name of a city like a City item;  
 4 - User text: item will display user text
+
+Bit 19: Secret overlay
 </td>
 </tr>
 
