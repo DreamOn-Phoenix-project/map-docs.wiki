@@ -23,9 +23,9 @@ Bit 2: Ignore cut planes
 Bit 3: No model hookups  
 
 Bits 4 and 5: LOD  
-0 = Dynamic (default)  
-1 = LOD from 100m  
-2 = LOD from 200m
+&nbsp;&nbsp;&nbsp;&nbsp;0 = Dynamic (default)  
+&nbsp;&nbsp;&nbsp;&nbsp;1 = LOD from 100m  
+&nbsp;&nbsp;&nbsp;&nbsp;2 = LOD from 200m
 
 Bit 12: Detail vegetation  
 Bit 13: No collision  
