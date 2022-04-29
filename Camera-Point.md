@@ -14,7 +14,8 @@ Item file: aux
 </td><td>
 See [[kDOP item]]. 
 
-Flags: none.
+Flags:  
+Bit 20: Secret viewpoint
 </td></tr>
 
 <tr><td>
