@@ -36,10 +36,15 @@ Bit 15: No mirror reflection
 
 <tr><td>
 <strong><code>token model</code></strong><br>
+</td><td>
+Unit name of the model.
+</td></tr>
+
+<tr><td>
 <strong><code>token model_look</code></strong><br>
 <strong><code>token model_variant</code></strong>
 </td><td>
-Self-explanatory.
+Look and variant of the model.
 </td></tr>
 
 <tr><td>
