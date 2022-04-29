@@ -15,7 +15,7 @@ Item file: aux
 See [[kDOP item]]. 
 
 Flags:  
-Bit 20: Secret viewpoint
+None.
 </td></tr>
 
 <tr><td>
