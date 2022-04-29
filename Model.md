@@ -31,7 +31,7 @@ Bit 12: Detail vegetation
 Bit 13: No collision  
 Bit 14: No shadows  
 Bit 15: No mirror reflection  
-
+Bit 17: Hide terrain
 </td></tr>
 
 <tr><td>
