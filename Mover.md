@@ -44,9 +44,15 @@ List of tags.
 
 <tr><td>
 <strong><code>token mover_model</code></strong><br>
-<strong><code>token look</code></strong>
 </td><td>
-Unit name of the model and its look.
+Unit name of the model .
+</td></tr>
+
+<tr><td>
+<strong><code>token look</code></strong><br>
+<strong><code>token variant</code></strong>
+</td><td>
+Look and variant of the model.
 </td></tr>
 
 <tr><td>
