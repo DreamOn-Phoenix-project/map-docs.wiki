@@ -38,7 +38,8 @@ The positions of the 4x4 control points of the item, relative to its center.
 <strong><code>u16 x_tess</code></strong><br>
 <strong><code>u16 z_tess</code></strong>
 </td><td>
-Amount of terrain quad columns and rows of the generated terrain (minus one, so setting it to 4, for example, will generate 5).
+<p>Amount of terrain quad columns and rows of the generated terrain (minus one, so setting it to 4, for example, will generate 5).</p>
+<p>The maximum value is 250.</p>
 </td></tr>
 
 <tr><td>
