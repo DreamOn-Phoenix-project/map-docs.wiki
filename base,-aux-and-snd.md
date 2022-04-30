@@ -1,6 +1,6 @@
 The .base, .aux and .snd files contain the items and nodes of a sector. The structure of all three files is identical; the only difference is which item types they contain.
 
-The .snd file is optional; the other two must be present even if one of them contains no items.
+The .snd file is optional. The other two must be present even if one of them contains no items.
 
 ## Structure
 
