@@ -20,7 +20,7 @@ Each sector has a size of 4000×4000 units (1 unit = 1 meter) and consists of th
 * the [[.desc|desc]] file, which describes the sector itself,
 * and the [[.layer|layer]] file, which stores editor layers.
 
-The .snd file is optional, but all other files must be present.
+The .snd and .layer files are optional.
 
 ## Data types
 Strings in this format are UTF8-encoded Pascal strings with a uint64 length prefix.
