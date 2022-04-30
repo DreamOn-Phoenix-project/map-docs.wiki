@@ -47,10 +47,12 @@ Contains the [[nodes|Node]] of the items in this file.
 </td></tr>
 
 <tr><td>
-<strong><code>u32 vis_area_child_count</code></strong><br>
+<strong><code>u32&nbsp;vis_area_child_count</code></strong><br>
 <strong><code>array_u64 uids</code></strong>
 </td><td>
-No idea what this is. Appears to be unused.
+<p>If there are any items in the file which are parented by a [[visibility area]], and that area is set to "Show objects" (items are only rendered if the camera is inside the area), those items' UIDs are cached here.</p>
+<p>The UID reference is written to the sector of the items, not the area.</p>
+<p>Each item's UID will only be written once, even if its is parented by multiple areas.</p>
 </td></tr>
 
 </table>
