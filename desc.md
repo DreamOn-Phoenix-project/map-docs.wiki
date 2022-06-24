@@ -26,13 +26,13 @@ Default values are (0,0) and (4000,4000).
 <tr><td>
 <strong><code>u32 flags</code></strong>
 </td><td>
-Sectors have flags apparently, but I don't know what they are.
+Sectors have flags apparently, but I don't know if there are any in use, and if yes, what they are.
 </td></tr>
 
 <tr><td>
 <strong><code>token climate_profile</code></strong>
 </td><td>
-Climate profile to use for this sector. Default value is <code>default</code>. Climates are defined in <code>/def/climate.sii</code>.
+Climate profile to use for this sector, as defined in <code>/def/climate.sii</code>. Default value is <code>default</code>.
 </td></tr>
 
 </table>
