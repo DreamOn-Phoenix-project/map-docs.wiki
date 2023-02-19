@@ -7,4 +7,4 @@ The file begins with the usual [[header|Header]].
 
 After this, it contains a UID referencing the map item, followed by one byte storing the layer. This is repeated until the EOF marker `0xFFFFFFFFFFFFFFFF`.
 
-There are 9 layers, from 0 to 8 inclusively, but as layer 0 is the layer items are assigned to by default, only 1 to 8 are stored in this file.
+There are 9 layers, from 0 to 8 inclusively. Since layer 0 is the layer which items are assigned to by default, only 1 to 8 are stored in this file.
