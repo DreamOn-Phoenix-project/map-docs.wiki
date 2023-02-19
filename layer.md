@@ -1,6 +1,6 @@
 The optional .layer file stores the associated editor layer of map items.
 
-Note that `edit_save_text` outputs the binary version of this file as well.
+Note that `edit_save_text` still outputs the binary version rather than a human.readable version of this file.
 
 # Structure
 The file begins with the usual [[header|Header]]. 
