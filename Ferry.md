@@ -32,6 +32,7 @@ Unit name of the ferry port, as defined in <code>/def/ferry</code>.
 </td><td>
 <p>UID of the [[prefab]] this ferry is linked to.</p>
 <p>As far as I understand it, the editor links a prefab when the ferry item is inside the prefab and the prefab has the ferry entrance flag enabled.</p>
+<p>Set to 0 if unlinked.</p>
 </td></tr>
 
 <tr><td>
