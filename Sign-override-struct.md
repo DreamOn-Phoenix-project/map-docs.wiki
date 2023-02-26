@@ -71,7 +71,7 @@ For line breaks.
 <strong><code>&lt;sub&gt;</code> and <code>&lt;sup&gt;</code></strong>
 
 Subscript and superscript.<br>
-This tag has the optional attribute `scale` for setting the relative scale of the text, where 1 means no change, values less than 1 are smaller and values greater than 1 are bigger than regular text.
+This tag has the optional attribute `scale` for setting the relative scale of the text, where 1 means no change, values less than 1 are smaller, and values greater than 1 are bigger than regular text.
 
 </td></tr>
 
