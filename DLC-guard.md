@@ -13,6 +13,9 @@ Current DLC guard values:
 * 10 = Black Sea and East
 * 11 = Iberia
 * 12 = Iberia and France
+* 13 = Russia *(shelved Heart of Russia DLC)*
+* 14 = Baltic and Russia
+* 15 = Krone
 
 ## In ATS
 * 1 = Nevada
