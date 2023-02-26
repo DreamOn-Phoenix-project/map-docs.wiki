@@ -38,7 +38,7 @@ UID of the node of the item.
 <strong><code>token sign_look</code></strong><br>
 <strong><code>token sign_variant</code></strong>
 </td><td>
-Self-explanatory.
+Look and variant of the model.
 </td></tr>
 
 <tr><td>
