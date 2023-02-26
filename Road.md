@@ -83,7 +83,7 @@ Unit name of the road.
 </td></tr>
 
 <tr><td>
-<strong><code>token right_lanes_variant</code></strong><br>
+<strong><code>token&nbsp;right_lanes_variant</code></strong><br>
 <strong><code>token left_lanes_variant</code></strong>
 </td><td>
 ?
