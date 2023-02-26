@@ -37,7 +37,7 @@ Flags:
 <strong><code>u32 model_count</code></strong>
 </td>
 <td>
-Amount of models (max. 4).
+Amount of models (max. 5).
 </td>
 </tr>
 
