@@ -45,7 +45,7 @@ Amount of items and nodes. In this format, both of these are at the top for some
 <strong><code>array_struct&nbsp;items</code></strong>
 </td><td>
 <p>Contains the items.</p>
-<p>Unlike [[sector files|base-and-aux]], there is no .base/.aux separation, and if an item is split into a .base part and a .data part, both parts are written one after the other.</p>
+<p>Unlike [[sector files|base%2C-aux-and-snd]], there is no .base/.aux separation, and if an item is split into a .base part and a .data part, both parts are written one after the other.</p>
 </td></tr>
 
 <tr><td>
